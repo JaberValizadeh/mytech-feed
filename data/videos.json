@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-06T09:51:50.473Z",
+  "generatedAt": "2026-12-07T01:52:33.892Z",
   "videos": [
+    {
+      "id": "m4sSThxGQL4",
+      "title": "Is Motorola... Back?",
+      "titleFa": "آیا Motorola برگشته است؟",
+      "channelName": "MKBHD",
+      "thumbnailUrl": "https://i.ytimg.com/vi/m4sSThxGQL4/hqdefault.jpg",
+      "publishedAt": "2026-12-06T20:48:09.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=m4sSThxGQL4",
+      "captionFa": "گوشی Moto Signature 27 کاملاً بی‌سرصدا به یکی از بهترین گوشی‌های سال تبدیل شده است. در این ویدیو بررسی می‌کنیم که آیا این دستگاه نشان‌دهنده بازگشت قدرتمند Motorola به بازار است یا خیر. این گوشی برای بررسی توسط Motorola در اختیار قرار گرفته است.",
+      "captionEn": "Out of nowhere, Moto Signature 27 has emerged as literally one of the best phones of the year. This video takes a look at whether Motorola is truly back in the smartphone game. The review unit was provided by Motorola.",
+      "category": "hardware",
+      "processedAt": "2026-12-07T01:52:29.519Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "i06U2avzGl0",
+      "title": "What really happens in a projector factory…",
+      "titleFa": "در یک کارخانه پروژکتور چه اتفاقی می‌افتد...",
+      "channelName": "Linus Tech Tips",
+      "thumbnailUrl": "https://i.ytimg.com/vi/i06U2avzGl0/hqdefault.jpg",
+      "publishedAt": "2026-12-06T17:00:12.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=i06U2avzGl0",
+      "captionFa": "در این ویدیو به چین سفر می‌کنیم تا نگاهی پشت صحنه به نحوه ساخت پروژکتورها در کارخانه XGIMI داشته باشیم. ما از مراحل مونتاژ موتور نوری، اپتیک دقیق و کنترل کیفیت بازدید می‌کنیم. همچنین نگاهی به عینک‌های هوشمند MemoMind و فناوری حکاکی لیزری MakeZen می‌اندازیم.",
+      "captionEn": "In this video, we travel to China to get a behind-the-scenes look at projector manufacturing at XGIMI. We explore light engine assembly, precision optics, lens manufacturing, and quality control. Additionally, we check out their MemoMind smart glasses and MakeZen laser engraving technology.",
+      "category": "hardware",
+      "processedAt": "2026-12-07T01:52:33.891Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "v3zaBcieYhg",
+      "title": "Movies Adam Savage Wishes He Could See Again for the First Time",
+      "titleFa": "فیلم‌هایی که Adam Savage آرزو می‌کند بتواند بار دیگر برای اولین بار تماشا کند",
+      "channelName": "Adam Savage’s Tested",
+      "thumbnailUrl": "https://i.ytimg.com/vi/v3zaBcieYhg/hqdefault.jpg",
+      "publishedAt": "2026-12-06T15:00:24.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=v3zaBcieYhg",
+      "captionFa": "در این ویدیو، Adam Savage به سوالات کاربران پاسخ می‌دهد و درباره فیلم‌هایی که دوست دارد دوباره برای اولین بار ببیند صحبت می‌کند. او همچنین توصیه‌هایی را برای سازندگان در زمینه تدوین ویدیوهای ساخت و ساز در YouTube به اشتراک می‌گذارد.",
+      "captionEn": "In this video, Adam Savage answers viewer questions and reflects on which movies he wishes he could experience for the first time again. He also shares advice for makers on editing their YouTube build videos.",
+      "category": "general",
+      "processedAt": "2026-12-07T01:52:25.075Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "TmtNq5pELvk",
+      "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+      "titleFa": "مسریابی معنایی چیست؟ انتخاب مدل هوشمندتر برای AI Agents",
+      "channelName": "IBM Technology",
+      "thumbnailUrl": "https://i.ytimg.com/vi/TmtNq5pELvk/hqdefault.jpg",
+      "publishedAt": "2026-12-06T12:00:05.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=TmtNq5pELvk",
+      "captionFa": "در این ویدیو بررسی می‌شود که چرا یک LLM به تنهایی نباید تمامی درخواست‌های ایجنت‌های هوش مصنوعی را مدیریت کند. Grace Ableidinger توضیح می‌دهد که چگونه مسیریابی معنایی به کاهش هزینه و تاخیر با انتخاب مدل مناسب بر اساس سختی، استدلال و امنیت کمک می‌کند.",
+      "captionEn": "This video explores why a single LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing helps reduce cost and latency by selecting the appropriate model based on difficulty, reasoning, and security.",
+      "category": "ai",
+      "processedAt": "2026-12-07T01:52:20.352Z",
+      "captionFromDescription": true
+    },
     {
       "id": "Pm09l-_p1eM",
       "title": "We Tested the 115\" TV Built for Millionaires",
@@ -2956,48 +3012,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "Bn8DhYpy-qI",
-      "title": "Grok Build leaks apps and Outlook goes dark worldwide",
-      "titleFa": "افشای اپلیکیشن‌های Grok Build و قطعی جهانی Outlook",
-      "channelName": "IBM Technology",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Bn8DhYpy-qI/hqdefault.jpg",
-      "publishedAt": "2026-11-18T09:30:38.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=Bn8DhYpy-qI",
-      "captionFa": "در این ویدیو از پادکست Security Intelligence، کارشناسان به بررسی اخبار مهم امنیت سایبری می‌پردازند. ابتدا موضوع افشای ده‌ها هزار اپلیکیشن Grok Build و خطرات امنیتی آنها بررسی می‌شود. سپس به قطعی جهانی سرویس Outlook از Microsoft 365 و نحوه مدیریت این بحران‌ها پرداخته خواهد شد.",
-      "captionEn": "In this episode of the Security Intelligence podcast, the hosts break down the latest cybersecurity news including exposed Grok Build apps and a global Outlook outage. They discuss why secure defaults are still not standard and how organizations handle major cloud provider disruptions.",
-      "category": "ai",
-      "processedAt": "2026-11-20T02:29:41.808Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "GSljlHN4xVY",
-      "title": "PoWa™ CRB 1920 Get started with Wizard in RobotStudio®",
-      "titleFa": "شروع کار با Wizard در RobotStudio برای PoWa CRB 1920",
-      "channelName": "ABB Robotics",
-      "thumbnailUrl": "https://i.ytimg.com/vi/GSljlHN4xVY/hqdefault.jpg",
-      "publishedAt": "2026-11-18T06:13:51.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=GSljlHN4xVY",
-      "captionFa": "در این ویدیو نحوه شروع به کار با Wizard Easy Programming در نرم‌افزار RobotStudio روی RobotWare 8 نمایش داده می‌شود. با خانواده ربات‌های PoWa Cobot می‌توانید در سریع‌ترین زمان ممکن ربات خود را راه‌اندازی کنید. همچنین می‌توانید برای یادگیری بیشتر در دوره‌های آنلاین ABB Robotics Academy ثبت‌نام کنید.",
-      "captionEn": "Watch to get started with Wizard Easy Programming in RobotStudio, running on RobotWare 8. Get up and running in no time with the PoWa Cobot Family. Learn more by registering for free e-learnings and tutorials on the ABB Robotics Academy Online Learning portal.",
-      "category": "robotics",
-      "processedAt": "2026-11-20T02:36:49.063Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "USiUp4kF3yE",
-      "title": "4 New Udemy AI Courses for 2027: AI FDE, Codex, Governance & Production Engineering",
-      "titleFa": "چهار دوره جدید Udemy AI برای سال 2027: AI FDE، Codex، حاکمیت و مهندسی تولید",
-      "channelName": "Krish Naik",
-      "thumbnailUrl": "https://i.ytimg.com/vi/USiUp4kF3yE/hqdefault.jpg",
-      "publishedAt": "2026-11-18T05:21:14.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=USiUp4kF3yE",
-      "captionFa": "در این ویدیو چهار دوره جدید Udemy در حوزه هوش مصنوعی برای سال 2027 معرفی می‌شوند. این دوره‌ها شامل حاکمیت هوش مصنوعی، مهندسی اعزام‌شده به جلو، تسلط بر ChatGPT و OpenAI و مهندسی تولید AI ایجنت هستند. لینک دوره‌ها با تخفیف ویژه برای مدت محدود ارائه شده است.",
-      "captionEn": "This video introduces four new Udemy AI courses for 2027, covering AI governance, forward deployed engineering, ChatGPT and OpenAI mastery, and production agentic AI engineering. Discounted links for these courses are provided for a limited time.",
-      "category": "ai",
-      "processedAt": "2026-11-20T02:33:13.191Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "euwIxfkAJMU",
       "title": "Principal Component Analysis (PCA): Concepts and Code",
       "titleFa": "تحلیل مؤلفه‌های اصلی (PCA): مفاهیم و کد",
@@ -3009,20 +3023,6 @@
       "captionEn": "This video explores the concepts and code behind Principal Component Analysis (PCA). It covers how to understand and implement this important statistical technique.",
       "category": "ai",
       "processedAt": "2026-11-20T02:31:29.532Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "JVHkb8PTMvc",
-      "title": "OpenAI GPT-6.2 Astra is Here - It's Not What You Think",
-      "titleFa": "مدل OpenAI GPT-6.2 Astra آمد - این آن چیزی نیست که فکر می‌کنید",
-      "channelName": "Matt Wolfe",
-      "thumbnailUrl": "https://i.ytimg.com/vi/JVHkb8PTMvc/hqdefault.jpg",
-      "publishedAt": "2026-11-18T01:43:27.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=JVHkb8PTMvc",
-      "captionFa": "در این ویدیو آخرین اخبار و پیشرفت‌های مربوط به حوزه هوش مصنوعی بررسی می‌شود. همچنین به قابلیت‌ها و ابزارهای جدید معرفی شده پرداخته شده است.",
-      "captionEn": "This video shares the latest news and advancements in the field of AI. It also explores various AI tools and recent updates.",
-      "category": "ai",
-      "processedAt": "2026-11-20T02:30:09.304Z",
       "captionFromDescription": true
     },
     {
