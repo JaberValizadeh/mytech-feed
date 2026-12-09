@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-08T13:09:33.107Z",
+  "generatedAt": "2026-12-09T00:51:47.721Z",
   "videos": [
+    {
+      "id": "9cAkSBXcPUk",
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "titleFa": "این هوش مصنوعی رایگان، اشتراک‌های AI را مضحک جلوه داد!",
+      "channelName": "Two Minute Papers",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9cAkSBXcPUk/hqdefault.jpg",
+      "publishedAt": "2026-12-08T14:23:44.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "captionFa": "این ویدیو به بررسی مدل هوش مصنوعی Qwen 4 35B می‌پردازد که به صورت رایگان عرضه شده است. این پیشرفت جدید باعث شده تا ارزش خرید اشتراک‌های پولی هوش مصنوعی زیر سوال برود. جزئیات و منابع این دستاورد در توضیحات ویدیو ذکر شده است.",
+      "captionEn": "This video discusses the Qwen 4 35B AI model, which is available for free and makes paid AI subscriptions look ridiculous. It highlights the capabilities of this new release using various sources and links. Further details and references are provided in the video description.",
+      "category": "ai",
+      "processedAt": "2026-12-09T00:51:19.862Z",
+      "captionFromDescription": true
+    },
     {
       "id": "jWO6xPTQ2ac",
       "title": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection & Other AI Debates",
@@ -2886,48 +2900,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "3cmv7AAQHH0",
-      "title": "Introducing NVIDIA Alpamayo 2 Edge: Real-Time Reasoning in the Vehicle",
-      "titleFa": "معرفی NVIDIA Alpamayo 2 Edge: استدلال بلادرنگ در خودرو",
-      "channelName": "NVIDIA Developer",
-      "thumbnailUrl": "https://i.ytimg.com/vi/3cmv7AAQHH0/hqdefault.jpg",
-      "publishedAt": "2026-11-19T23:00:33.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=3cmv7AAQHH0",
-      "captionFa": "در این ویدیو مدل NVIDIA Alpamayo 2 Edge معرفی می‌شود که یک مدل بینایی-زبان-عمل مبتنی بر استدلال با ۲ میلیارد پارامتر است. این مدل برای استقرار بلادرنگ درون خودرو روی پلتفرم NVIDIA DRIVE AGX Thor طراحی شده است. مارکو پاوونه، معاون تحقیقات هوش مصنوعی فیزیکی، معماری، قابلیت‌های کلیدی و نحوه استفاده از این مدل در توسعه خودروهای خودران را بررسی می‌کند.",
-      "captionEn": "This video introduces NVIDIA Alpamayo 2 Edge, a compact 2-billion-parameter Vision-Language-Action model designed for real-time, in-vehicle deployment on NVIDIA DRIVE AGX Thor. Marco Pavone, VP of Physical AI Research, walks through its architecture, key capabilities, and how to use it in autonomous vehicle development workflows.",
-      "category": "ai",
-      "processedAt": "2026-11-20T02:39:12.962Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "TmZ4RCXYsTQ",
-      "title": "Hugging Face Inference Is Now Powered by OpenRouter",
-      "titleFa": "اجرای مدل‌های Hugging Face اکنون توسط OpenRouter پشتیبانی می‌شود",
-      "channelName": "Hugging Face",
-      "thumbnailUrl": "https://i.ytimg.com/vi/TmZ4RCXYsTQ/hqdefault.jpg",
-      "publishedAt": "2026-11-19T22:15:17.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=TmZ4RCXYsTQ",
-      "captionFa": "در این ویدیو آموزش داده می‌شود که چگونه درخواست‌های استنتاج Hugging Face می‌توانند از طریق OpenRouter هدایت شوند تا به ارائه‌دهندگان مختلف دسترسی داشته باشید. این آموزش شامل بررسی تجربه چت با مدل، معیارهای ارائه‌دهنده، یکپارچه‌سازی‌های برنامه‌ها و ایجنت‌های کدنویسی، قیمت‌گذاری و کنترل‌های ارائه‌دهنده است.",
-      "captionEn": "This video covers how Hugging Face inference requests can now route through OpenRouter, giving you access to available providers directly from model pages. It walks through the model chat experience, provider metrics, app and coding-agent integrations, pricing, and provider controls.",
-      "category": "ai",
-      "processedAt": "2026-11-20T02:32:14.535Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "79lv9HPXbEY",
-      "title": "How to Fine-Tune Models Beyond Cosmos With NVIDIA Cosmos Framework",
-      "titleFa": "چگونه مدل‌ها را فراتر از Cosmos با فریم‌ورک NVIDIA Cosmos تنظیم دقیق کنیم",
-      "channelName": "NVIDIA Developer",
-      "thumbnailUrl": "https://i.ytimg.com/vi/79lv9HPXbEY/hqdefault.jpg",
-      "publishedAt": "2026-11-19T20:46:32.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=79lv9HPXbEY",
-      "captionFa": "در این آموزش یاد می‌گیرید که چگونه مدل Qwen3-VL را برای پرسش و پاسخ ویدیویی ربات با استفاده از فریم‌ورک NVIDIA Cosmos و مهارت‌های ایجنت تنظیم دقیق کنید. این ویدیو مراحل کامل دستورالعمل RoboVQA از جمله راه‌اندازی محیط، آماده‌سازی داده‌ها، ارزیابی پایه، آموزش و استخراج مدل را پوشش می‌دهد. همچنین نحوه اجرای این چرخه کاری توسط یک ایجنت کدنویسی و مقایسه نتایج مدل پایه با مدل تنظیم دقیق‌شده روی کلیپ ربات نمایش داده می‌شود.",
-      "captionEn": "In this tutorial, learn how to fine-tune Qwen3-VL for robot video question answering using the NVIDIA Cosmos Framework and agent skills. Follow the complete RoboVQA recipe from environment setup and data preparation to training and model export. See how a coding agent runs the workflow and compare the performance of the base versus fine-tuned models.",
-      "category": "robotics",
-      "processedAt": "2026-11-20T02:39:17.703Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "KGA7B_c_S4s",
       "title": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
       "titleFa": "عرضه اولیه سهام Anthropic و انتشار GPT 6.2 Astra، اما داستان بزرگتری در جریان است",
@@ -2942,20 +2914,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "FORdPIWOH5k",
-      "title": "Gemini and the path to AGI with Koray Kavukcuoglu",
-      "titleFa": "جمینای و مسیر رسیدن به AGI با Koray Kavukcuoglu",
-      "channelName": "Google DeepMind",
-      "thumbnailUrl": "https://i.ytimg.com/vi/FORdPIWOH5k/hqdefault.jpg",
-      "publishedAt": "2026-11-19T19:58:06.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=FORdPIWOH5k",
-      "captionFa": "در این ویدیو، Professor Hannah Fry با Koray Kavukcuoglu، مدیر ارشد و معمار ارشد AI در Google DeepMind گفتگو می‌کند. آن‌ها درباره اهمیت محصولات دنیای واقعی برای ساخت هوش مصنوعی عمومی یا همان AGI، تکامل معماری Gemini و موضوع بهبود خودکار بازگشتی بحث می‌کنند. همچنین مباحث مربوط به ایمنی، تیم‌های ایجنت و بنچمارک‌ها نیز بررسی می‌شود.",
-      "captionEn": "In this video, Professor Hannah Fry reunites with Koray Kavukcuoglu, SVP at Google DeepMind and Chief AI Architect at Google. They discuss why real-world products are essential for building artificial general intelligence (AGI), how the Gemini architecture continuously evolves, and the topic of recursive self-improvement. The conversation also covers safety, agent teams, and benchmarks.",
-      "category": "ai",
-      "processedAt": "2026-11-20T02:32:37.194Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "H2tmNDX9FnQ",
       "title": "Full Course: AI Coding Workflows From Cloud to Local",
       "titleFa": "دوره کامل: گردش‌های کاری برنامه‌نویسی هوش مصنوعی از کلود تا لوکال",
@@ -2967,34 +2925,6 @@
       "captionEn": "This comprehensive course teaches you how to regain complete control over your AI models, costs, and code. You will learn step-by-step how to rebuild a Python application across cloud, hybrid, and fully local setups. The video also covers utilizing local models with LM Studio and cloud models via OpenRouter.",
       "category": "ai",
       "processedAt": "2026-11-20T02:31:06.981Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "Qxor6jpfSiU",
-      "title": "The only software that didn’t break this week...",
-      "titleFa": "تنها نرم‌افزاری که این هفته خراب نشد...",
-      "channelName": "Fireship",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Qxor6jpfSiU/hqdefault.jpg",
-      "publishedAt": "2026-11-19T17:40:33.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=Qxor6jpfSiU",
-      "captionFa": "این ویدیو به بررسی ابزارها و فریم‌ورک‌های جدید دنیای برنامه‌نویسی می‌پردازد. از قابلیت استفاده از ایجنت‌های کدنویسی در محیط یکپارچه JetBrains Air گرفته تا انتشار نسخه جدید Solid 2.0 پس از پنج سال. این بررسی نگاهی دقیق به فناوری‌های جدید برای توسعه‌دهندگان نرم‌افزار دارد.",
-      "captionEn": "This video explores the latest tools and frameworks in the programming world. It covers using coding agents side by side in JetBrains Air and the release of Solid 2.0 after over five years. It is a quick look at new software technologies for developers.",
-      "category": "software",
-      "processedAt": "2026-11-20T02:41:14.701Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "42rRIEZqtAE",
-      "title": "How Chemical Imaging Solves a Centuries-Old Art Mystery",
-      "titleFa": "چگونه تصویربرداری شیمیایی یک معما‌ی هنری چندصدساله را حل می‌کند",
-      "channelName": "Adam Savage’s Tested",
-      "thumbnailUrl": "https://i.ytimg.com/vi/42rRIEZqtAE/hqdefault.jpg",
-      "publishedAt": "2026-11-19T15:00:21.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=42rRIEZqtAE",
-      "captionFa": "آدام ساویج از آزمایشگاه تصویربرداری شیمیایی در گالری ملی هنر در واشنگتن دی‌سی بازدید می‌کند تا علم پیشرفته پشت حفاظت از آثار هنری را بررسی کند. او به همراه متخصصان بررسی می‌کند که چگونه فناوری‌های پیشرفته جزئیات پنهان زیر سطح یک شاهکار ۸۰۰ ساله را آشکار می‌کنند. کشف کنید که چگونه فناوری‌های فضایی به مهندسی معکوس تکنیک‌های هنرمندان استاد و حفاظت از میراث فرهنگی کمک می‌کنند.",
-      "captionEn": "Adam Savage visits the chemical imaging lab at the National Gallery of Art to explore the cutting-edge science behind art conservation. Teaming up with conservators and scientists, he gets an inside look at how advanced technologies uncover hidden details beneath the surface of an ancient masterpiece. Discover how space-grade technology helps reverse-engineer master artists' techniques and protect cultural heritage.",
-      "category": "science",
-      "processedAt": "2026-11-20T02:40:11.558Z",
       "captionFromDescription": true
     },
     {
@@ -3149,20 +3079,6 @@
       "captionEn": "In this video, an auto-driving ball-wheeled omni-directional car is built using the Arduino Ventuno Q board, ROS2, and the Nav2 navigation stack. It utilizes two RPLIDAR S3 LIDARS for mapping and navigation. This project is developed as part of a sponsored advertisement for the new Arduino Ventuno Q.",
       "category": "robotics",
       "processedAt": "2026-11-20T02:35:27.991Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "8944biinHgE",
-      "title": "Git Explained in 25 Mins | Git and GitHub Tutorial",
-      "titleFa": "آموزش Git در ۲۵ دقیقه | آموزش Git و GitHub",
-      "channelName": "TechWorld with Nana",
-      "thumbnailUrl": "https://i.ytimg.com/vi/8944biinHgE/hqdefault.jpg",
-      "publishedAt": "2026-11-09T15:00:21.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=8944biinHgE",
-      "captionFa": "این ویدیو به آموزش Git و GitHub برای افراد مبتدی و مهندسانی می‌پردازد که هر روز از Git استفاده می‌کنند اما به طور کامل آن را درک نکرده‌اند. شما یاد خواهید گرفت که یک commit واقعاً چیست، شاخه‌ها چگونه کار می‌کنند، HEAD چه معنایی دارد و چه زمانی باید از دستورات git reset، revert و rebase استفاده کنید. با تصاویر ساده و بدون نیاز به حفظ کردن، مفهوم پشت این ابزارها برای شما روشن خواهد شد.",
-      "captionEn": "This video explains Git and GitHub for beginners and engineers who use Git every day without fully understanding it. You will learn what a commit really is, how branches work, what HEAD means, and when to use git reset, revert and rebase with simple visuals and no memorization required.",
-      "category": "software",
-      "processedAt": "2026-11-20T02:42:22.206Z",
       "captionFromDescription": true
     },
     {
