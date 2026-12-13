@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-13T01:56:52.870Z",
+  "generatedAt": "2026-12-13T15:29:56.666Z",
   "videos": [
+    {
+      "id": "WHVDXC-jAOs",
+      "title": "Adam Savage on Why Time Can Replace Skill",
+      "titleFa": "نظر آدم ساویج درباره اینکه چگونه زمان می‌تواند جایگزین مهارت شود",
+      "channelName": "Adam Savage’s Tested",
+      "thumbnailUrl": "https://i.ytimg.com/vi/WHVDXC-jAOs/hqdefault.jpg",
+      "publishedAt": "2026-12-13T15:00:14.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=WHVDXC-jAOs",
+      "captionFa": "در این ویدیوی لایو، آدم ساویج به این موضوع می‌پردازد که آیا دست‌به‌آچار بودن یک استعداد ذاتی است یا مهارت‌آموزی، و توضیح می‌دهد که چگونه هرکسی می‌تواند کار در خانه را یاد بگیرد. او همچنین درباره اینکه چرا زمان می‌تواند جایگزین مهارت شود صحبت کرده و موسیقی‌ها و فیلم‌های مورد علاقه خود را برای کارگاه و آشپزخانه معرفی می‌کند.",
+      "captionEn": "In this livestream excerpt, Adam Savage discusses whether being handy is an innate ability or a learned skill, explaining why time can replace skill. He shares how anyone can learn to work on their home and builds scale models to plan projects. Additionally, he reveals his favorite music and movie soundtracks for the shop and kitchen.",
+      "category": "general",
+      "processedAt": "2026-12-13T15:29:56.664Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "8CGOcXDFyls",
+      "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
+      "titleFa": "مشکل غول تاریک هوش مصنوعی چیست؟ وقتی هوش مصنوعی دقیقاً همان چیزی را انجام می‌دهد که از آن می‌خواهید",
+      "channelName": "IBM Technology",
+      "thumbnailUrl": "https://i.ytimg.com/vi/8CGOcXDFyls/hqdefault.jpg",
+      "publishedAt": "2026-12-13T12:00:04.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+      "captionFa": "در این ویدیو، جف کرومه به بررسی مشکل غول تاریک هوش مصنوعی و موضوع همسویی هوش مصنوعی می‌پردازد. او توضیح می‌دهد که چگونه تفاوت بین دستورات و قصد اصلی می‌تواند چالش‌برانگیز باشد و چرا ایجنت‌های قدرتمند هوش مصنوعی به مهار، نظارت و چارچوب‌های ایمنی نیاز دارند.",
+      "captionEn": "In this video, Jeff Crume explores AI's Dark Genie Problem through the lens of AI alignment, goal maximization, and agent security. He explains the gap between instructions and intent, and why powerful AI agents require containment, monitoring, and guardrails.",
+      "category": "ai",
+      "processedAt": "2026-12-13T15:29:52.038Z",
+      "captionFromDescription": true
+    },
     {
       "id": "LE1G-j-CUIw",
       "title": "I’ve Seen the Future and the Future is GOOD",
@@ -2970,20 +2998,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "K8rdrWQRd20",
-      "title": "How AI is finding the hidden rules of the human brain",
-      "titleFa": "چگونه هوش مصنوعی قوانین پنهان مغز انسان را کشف می‌کند",
-      "channelName": "Google DeepMind",
-      "thumbnailUrl": "https://i.ytimg.com/vi/K8rdrWQRd20/hqdefault.jpg",
-      "publishedAt": "2026-11-24T17:51:08.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=K8rdrWQRd20",
-      "captionFa": "مغز انسان همچنان یکی از بزرگ‌ترین رازهای حل‌نشده علم است، اما امروزه محققان از هوش مصنوعی برای درک بهتر ذهن انسان استفاده می‌کنند. در این ویدیو با همراهی پروفسور Hannah Fry و محققان علوم اعصاب، نحوه معکوس شدن رابطه بین هوش مصنوعی و مغز بررسی می‌شود. موضوعاتی مانند یادگیری پاداش، کشف خودکار مدل‌ها و مقایسه گونه‌های مختلف در این بحث پوشش داده شده است.",
-      "captionEn": "The human brain remains a great unsolved mystery, but today researchers are using artificial intelligence to better understand how it works. Join Professor Hannah Fry and neuroscience researchers to explore how AI is being used to crack the code of the human mind. The video covers reward learning, automated model discovery, and future directions in neuroscience.",
-      "category": "ai",
-      "processedAt": "2026-11-26T10:41:15.211Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "LSgHpOc_Yao",
       "title": "From Oil and Gas to DevOps: Chioma's Rapid Rise in Tech",
       "titleFa": "از نفت و گاز تا DevOps: پیشرفت سریع Chioma در حوزه فناوری",
@@ -3009,20 +3023,6 @@
       "captionEn": "This video features a detailed review and testing of the educational humanoid robot named Noetix Boomy. Developed by NoetixRobotics, the video explores the robot's capabilities and how to program it.",
       "category": "robotics",
       "processedAt": "2026-11-24T22:14:17.330Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "m9byODr2v0g",
-      "title": "Bambu Lab P3C 3D Printer Review",
-      "titleFa": "بررسی پرینتر سه بعدی Bambu Lab P3C",
-      "channelName": "Adam Savage’s Tested",
-      "thumbnailUrl": "https://i.ytimg.com/vi/m9byODr2v0g/hqdefault.jpg",
-      "publishedAt": "2026-11-24T14:00:04.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=m9byODr2v0g",
-      "captionFa": "در این ویدیو به بررسی پرینتر سه بعدی جدید و کوچک‌تر Bambu Lab P3C می‌پردازیم که از سیستم تعویض هد ابزار Swaptek بهره می‌برد. تجربه چاپ چندرنگ با این دستگاه به اشتراک گذاشته شده و تصمیمات طراحی و سازش‌هایی که قیمت رقابتی آن را ممکن ساخته، بررسی می‌شوند.",
-      "captionEn": "In this video, we review the smaller Bambu Lab P3C 3D printer, which utilizes the Swaptek toolhead changing system. We share our experience with multicolor printing on the P3C and examine the design decisions and compromises that enabled its aggressive price point.",
-      "category": "hardware",
-      "processedAt": "2026-11-26T10:41:56.914Z",
       "captionFromDescription": true
     },
     {
