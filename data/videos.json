@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-12T09:17:41.669Z",
+  "generatedAt": "2026-12-13T01:56:52.870Z",
   "videos": [
+    {
+      "id": "LE1G-j-CUIw",
+      "title": "I’ve Seen the Future and the Future is GOOD",
+      "titleFa": "آینده را دیده‌ام و آینده خوب است",
+      "channelName": "Linus Tech Tips",
+      "thumbnailUrl": "https://i.ytimg.com/vi/LE1G-j-CUIw/hqdefault.jpg",
+      "publishedAt": "2026-12-12T17:38:15.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=LE1G-j-CUIw",
+      "captionFa": "لینس پس از یک ماه استفاده از لپ‌تاپ MSI مجهز به فناوری RTX Spark، نظر خود را درباره آن تغییر داده است. در این ویدیو بررسی می‌شود که آیا این تغییر نظر مثبت بوده است یا خیر. این ویدیو توسط MSI حمایت مالی شده است.",
+      "captionEn": "Linus shares his updated thoughts after living with an MSI laptop featuring RTX Spark technology for a whole month. Watch to find out if his perspective on the device has changed for the better or worse. This video is sponsored by MSI.",
+      "category": "hardware",
+      "processedAt": "2026-12-13T01:56:52.869Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "_Jd0SsM3ryY",
+      "title": "The Secret to My Animated Diagrams (It's Free Software!)",
+      "titleFa": "راز نمودارهای متحرک من (این یک نرم‌افزار رایگان است!)",
+      "channelName": "DroneBot Workshop",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_Jd0SsM3ryY/hqdefault.jpg",
+      "publishedAt": "2026-12-12T16:15:12.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_Jd0SsM3ryY",
+      "captionFa": "در این ویدیو به پرتکرارترین سوال کاربران درباره نحوه ساخت نمودارهای سیم‌کشی متحرک پاسخ داده می‌شود. سازنده کانال پس از غیبتی طولانی بازگشته و پیش از پرداختن به مباحث ESP32، Home Assistant و رباتیک، ابزار نرم‌افزاری رایگانی را که برای این کار استفاده می‌کند معرفی می‌کند.",
+      "captionEn": "In this video, the most frequently asked question about how animated wiring diagrams are created is answered. The creator returns after a long hiatus and introduces the free software used for making these diagrams before diving into upcoming ESP32, Home Assistant, and robotics content.",
+      "category": "robotics",
+      "processedAt": "2026-12-13T01:56:39.566Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "A2jVyZbmw7A",
+      "title": "The Insane Engineering of Nokia 3310",
+      "titleFa": "مهندسی شگفت‌انگیز Nokia 3310",
+      "channelName": "Real Engineering",
+      "thumbnailUrl": "https://i.ytimg.com/vi/A2jVyZbmw7A/hqdefault.jpg",
+      "publishedAt": "2026-12-12T16:04:26.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=A2jVyZbmw7A",
+      "captionFa": "این ویدیو به بررسی مهندسی ساخت و طراحی گوشی معروف Nokia 3310 می‌پردازد. این بررسی شامل جزئیات ساختار و ویژگی‌هایی است که این دستگاه را به یکی از مقاوم‌ترین گوشی‌های تاریخ تبدیل کرده است.",
+      "captionEn": "This video explores the incredible engineering and design of the iconic Nokia 3310. It delves into the structural details and features that made this device one of the most durable phones in history.",
+      "category": "hardware",
+      "processedAt": "2026-12-13T01:56:43.979Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "Y3AtOcacgy8",
+      "title": "Is Adam Savage a Car Guy?",
+      "titleFa": "آیا آدم ساویج یک ماشین‌باز است؟",
+      "channelName": "Adam Savage’s Tested",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Y3AtOcacgy8/hqdefault.jpg",
+      "publishedAt": "2026-12-12T15:00:04.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Y3AtOcacgy8",
+      "captionFa": "در این برش از لایواستریم، Adam Savage به سوال یکی از اعضای کانال درباره میزان علاقه‌اش به ماشین پاسخ می‌دهد و ما را با خودروهای گذشته، حال و آینده‌اش همراه می‌کند. او از اولین ماشین خود یعنی یک Volvo مدل ۱۹۷۸ تا اتومبیل‌های مختلفی که داشته است و داستان‌های مرتبط با آن‌ها می‌گوید. همچنین او درباره علاقه خود به میکروکارها، خودروهای Kei ژاپنی و تمایلش برای برقی کردن یک BMW صحبت می‌کند.",
+      "captionEn": "In this live stream excerpt, Adam Savage answers a member's question about how much of a car guy he is, walking us through his past, present, and future vehicles. He shares stories about his first car, a 1978 Volvo, various other vehicles he has owned throughout his life, and his future automotive projects. He also discusses his love for microcars, Japanese Kei trucks, and his hopes to electrify a BMW.",
+      "category": "general",
+      "processedAt": "2026-12-13T01:56:48.404Z",
+      "captionFromDescription": true
+    },
     {
       "id": "44AdpH-4teM",
       "title": "Even Local AI Isn’t Safe",
@@ -2970,34 +3026,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "OX9-zSfT4xI",
-      "title": "What Is Sovereign AI? Data, Models & AI Agents Explained",
-      "titleFa": "هوش مصنوعی حاکم (Sovereign AI) چیست؟ بررسی داده‌ها، مدل‌ها و AI Agents",
-      "channelName": "IBM Technology",
-      "thumbnailUrl": "https://i.ytimg.com/vi/OX9-zSfT4xI/hqdefault.jpg",
-      "publishedAt": "2026-11-24T12:00:16.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=OX9-zSfT4xI",
-      "captionFa": "در این ویدیو بررسی می‌شود که چگونه هوش مصنوعی حاکم فراتر از کنترل محل ذخیره‌سازی داده‌ها می‌رود. سام آنتونی توضیح می‌دهد که چگونه حاکمیت شامل مدل‌های هوش مصنوعی، زیرساخت، استنتاج و مدیریت می‌شود. همچنین یاد می‌گیرید که چگونه ابزارهای کنترلی و استقرار هیبرید به تیم‌ها کمک می‌کنند تا از هوش مصنوعی به روش خود استفاده کنند.",
-      "captionEn": "In this video, you will learn how Sovereign AI goes far beyond controlling where data lives. Sam Anthony explains how sovereignty extends across AI models, infrastructure, inference, governance, and AI agents. Discover how hybrid deployment and continuous controls help teams use AI on their own terms.",
-      "category": "ai",
-      "processedAt": "2026-11-24T22:13:49.161Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "cdlcgee9Ogw",
-      "title": "Automating Steering Wheel Heating with Robotics and Digital Twin Technology",
-      "titleFa": "خودکارسازی گرمکن فرمان خودرو با فناوری رباتیک و دیجیتال توئین",
-      "channelName": "ABB Robotics",
-      "thumbnailUrl": "https://i.ytimg.com/vi/cdlcgee9Ogw/hqdefault.jpg",
-      "publishedAt": "2026-11-24T08:50:05.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=cdlcgee9Ogw",
-      "captionFa": "در این ویدیو نحوه توسعه یک فرآیند کاملاً خودکار برای یکپارچه‌سازی سیم‌های گرمایشی در فرمان‌های نسل جدید توسط ZF LIFETEC و Robot-Technology GmbH را کشف کنید. با استفاده از رباتیک، نرم‌افزار RobotStudio و فناوری دیجیتال توئین، مدل‌های جدید فرمان پیش از آغاز تولید شبیه‌سازی، تایید و بهینه‌سازی می‌شوند که این امر زمان پیاده‌سازی را کاهش داده و انعطاف‌پذیری، کیفیت و عملکرد گرمایشی را بهبود می‌بخشد.",
-      "captionEn": "Discover how ZF LIFETEC and Robot-Technology GmbH developed a highly automated process for integrating heating wires into next-generation steering wheels. By using robotics, RobotStudio, and digital twin technology, new steering wheel variants can be simulated, validated, and optimized before production starts, reducing implementation time while improving flexibility, quality, and heating performance.",
-      "category": "robotics",
-      "processedAt": "2026-11-26T10:41:28.591Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "zqzk43bSdDI",
       "title": "Since last year, we asked: “What if AI solved the Riemann Hypothesis?”",
       "titleFa": "از سال گذشته پرسیدیم: «چه می‌شود اگر AI فرضیه ریمان را حل کند؟»",
@@ -3180,20 +3208,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "xod_mCN-K38",
-      "title": "What Is Worth Saving Before the ISS Deorbits?",
-      "titleFa": "چه چیزی ارزش دارد قبل از خارج شدن ISS از مدار نجات داده شود؟",
-      "channelName": "Real Engineering",
-      "thumbnailUrl": "https://i.ytimg.com/vi/xod_mCN-K38/hqdefault.jpg",
-      "publishedAt": "2026-11-07T16:32:11.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=xod_mCN-K38",
-      "captionFa": "در این ویدیو بررسی می‌شود که با نزدیک شدن به زمان پایان کار ISS، چه تجهیزات و اقلام باارزشی را می‌توان پیش از سقوط کنترل‌شده آن به زمین نجات داد. این بررسی ابعاد مختلف چالش‌های مهندسی و لجستیکی بازگرداندن تجهیزات از فضا را پوشش می‌دهد.",
-      "captionEn": "This video explores what valuable equipment and items can be saved from the ISS before its controlled deorbit. It covers the various engineering and logistical challenges of bringing equipment back from space as the station approaches the end of its operational life.",
-      "category": "science",
-      "processedAt": "2026-11-20T02:39:36.289Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "Ag7YBRcOQ7g",
       "title": "JROTC at VEX Worlds 2026",
       "titleFa": "مسابقات JROTC در VEX Worlds 2026",
@@ -3331,20 +3345,6 @@
       "captionEn": "Learn how to build a stand-alone language translator using a Raspberry Pi 5. This video demonstrates how to set up the Google Gemma Translator and add support for additional languages. The project allows you to translate between different languages without requiring an internet connection.",
       "category": "robotics",
       "processedAt": "2026-11-20T02:38:50.774Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "-P2dN1GSKz0",
-      "title": "PiZZa - Turn a Raspberry Pi Zero into a High-Performance Microcontroller",
-      "titleFa": "پیزا - تبدیل یک Raspberry Pi Zero به یک میکروکنترلر با کارایی بالا",
-      "channelName": "DroneBot Workshop",
-      "thumbnailUrl": "https://i.ytimg.com/vi/-P2dN1GSKz0/hqdefault.jpg",
-      "publishedAt": "2026-07-26T16:46:08.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=-P2dN1GSKz0",
-      "captionFa": "در این ویدیو یاد می‌گیرید که چگونه بردهای قدیمی Raspberry Pi Zero و Pi 2 W خود را به میکروکنترلرهای قدرتمندی تبدیل کنید که با استفاده از Arduino IDE قابل برنامه‌نویسی هستند. این پروژه به شما امکان می‌دهد از بردهای استفاده‌نشده خود برای کارهای جدید بهره ببرید. مراحل راه‌اندازی این سیستم روی یک برد Raspberry Pi Zero 2 W به طور کامل بررسی می‌شود.",
-      "captionEn": "In this video, you will learn how to turn your unused Raspberry Pi Zero and Pi 2 W boards into powerful microcontrollers that can be programmed using the Arduino IDE. The host shares a recipe called PiZZa to repurpose these old boards. The setup process is demonstrated using a Raspberry Pi Zero 2 W board.",
-      "category": "robotics",
-      "processedAt": "2026-11-20T02:38:55.224Z",
       "captionFromDescription": true
     },
     {
