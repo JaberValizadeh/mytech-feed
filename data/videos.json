@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-13T15:29:56.666Z",
+  "generatedAt": "2026-12-14T06:10:23.980Z",
   "videos": [
+    {
+      "id": "2Dnj9Dw-lX0",
+      "title": "Costco Knows Something I Don't",
+      "titleFa": "کاستکو چیزی می‌داند که من نمی‌دانم",
+      "channelName": "Linus Tech Tips",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2Dnj9Dw-lX0/hqdefault.jpg",
+      "publishedAt": "2026-12-13T17:00:15.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2Dnj9Dw-lX0",
+      "captionFa": "فروشگاه Costco محصولات متنوعی می‌فروشد و حضور یک کالا در آن معمولاً نشان‌دهنده موفقیت آن است. به همین دلیل ما کامپیوتر All-In-One ایسر یعنی Acer Aspire AIO را از کاستکو خریداری کردیم تا آن را جعبه‌گشایی کنیم و ببینیم آیا قیمت آن واقعاً ارزش خرید دارد یا خیر.",
+      "captionEn": "Costco is home to all sorts of products, which led us to question why they sell an All-In-One computer. We bought the Acer Aspire AIO from Costco to unbox it in the office and see if the price they charge is really worth it.",
+      "category": "hardware",
+      "processedAt": "2026-12-14T06:10:23.979Z",
+      "captionFromDescription": true
+    },
     {
       "id": "WHVDXC-jAOs",
       "title": "Adam Savage on Why Time Can Replace Skill",
@@ -2967,20 +2981,6 @@
       "captionEn": "The Annual VEX Robotics Educators Conference gives educators a unique chance to learn from and network with teachers from around the world. Attendees can engage in joint workshops set against the backdrop of the World's Largest Robotics Competition.",
       "category": "robotics",
       "processedAt": "2026-11-24T22:14:33.111Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "4nFA4zntF7I",
-      "title": "Java4Shell Exploit - Computerphile",
-      "titleFa": "آسیب‌پذیری Java4Shell - کامپیوترفایل",
-      "channelName": "Computerphile",
-      "thumbnailUrl": "https://i.ytimg.com/vi/4nFA4zntF7I/hqdefault.jpg",
-      "publishedAt": "2026-11-24T19:07:58.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=4nFA4zntF7I",
-      "captionFa": "در این ویدیو دکتر Steve Bagley درباره آسیب‌پذیری جدید Java4Shell صحبت می‌کند و به همه توصیه می‌کند که سیستم‌های خود را سریعاً به‌روزرسانی کنند. این اکسپلویت جدید بار دیگر اهمیت امنیت نرم‌افزار و پچ کردن مداوم را نشان می‌دهد.",
-      "captionEn": "In this video, Dr Steve Bagley discusses the Java4Shell exploit and urges everyone to patch their systems immediately. This new exploit highlights the ongoing importance of software security and regular updates.",
-      "category": "software",
-      "processedAt": "2026-11-24T22:15:05.341Z",
       "captionFromDescription": true
     },
     {
