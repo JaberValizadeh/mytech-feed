@@ -1,6 +1,76 @@
 {
-  "generatedAt": "2026-12-17T15:23:28.993Z",
+  "generatedAt": "2026-12-18T08:02:24.911Z",
   "videos": [
+    {
+      "id": "DV5aTW8ExF4",
+      "title": "The Most Anticipated Upgrade of ALL Time - AMD $5000 Ultimate Tech Upgrade",
+      "titleFa": "موردانتظارترین ارتقای تمام دوران - ارتقای نهایی ۵۰۰۰ دلاری سخت‌افزار AMD",
+      "channelName": "Linus Tech Tips",
+      "thumbnailUrl": "https://i.ytimg.com/vi/DV5aTW8ExF4/hqdefault.jpg",
+      "publishedAt": "2026-12-17T18:06:51.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=DV5aTW8ExF4",
+      "captionFa": "در این ویدیو، ریس ماری پس از سال‌ها کمک به دیگران، بالاخره یک ارتقای نهایی ۵۰۰۰ دلاری با محصولات AMD دریافت می‌کند. سیستم او با قطعات جدید مبتنی بر Ryzen، یک NAS با ظرفیت بالا، تجهیزات استریم ارتقاییافته و یک پرینتر سه بعدی پیشرفته دگرگون می‌شود. این پروژه شامل سخت‌افزارهای قدرتمندی است که تجربه کاربری او را به طور کامل تغییر می‌دهد.",
+      "captionEn": "In this video, Reece Murray finally receives his own $5,000 ultimate tech upgrade powered by AMD after years of helping others. Watch as his setup is transformed with a new Ryzen-powered PC, a high-capacity NAS, upgraded streaming gear, and an advanced 3D printer. This comprehensive hardware overhaul brings cutting-edge performance to his workspace.",
+      "category": "hardware",
+      "processedAt": "2026-12-18T08:02:07.201Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "l3FJZzTTXl0",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "titleFa": "نگاهی به هوش مصنوعی در سال 2026 با Hannah Fry",
+      "channelName": "Google DeepMind",
+      "thumbnailUrl": "https://i.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
+      "publishedAt": "2026-12-17T18:00:28.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "captionFa": "در این قسمت ویژه از پادکست Google DeepMind، پروفسور Hannah Fry به بررسی مهم‌ترین دستاوردهای هوش مصنوعی و علم در سال 2026 می‌پردازد. این اپیزود شامل مرور گفتگوهای مهم درباره پژوهش‌های هوش مصنوعی، بهبود خودکار و آینده مدل‌های Gemini است.",
+      "captionEn": "In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations from 2026. The episode explores key advancements in AI research, recursive self-improvement, and the future of Gemini with leading experts.",
+      "category": "ai",
+      "processedAt": "2026-12-18T08:01:39.832Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "jkMAv5hM0JA",
+      "title": "What a month in AI!",
+      "titleFa": "چه ماهی در دنیای هوش مصنوعی!",
+      "channelName": "sentdex",
+      "thumbnailUrl": "https://i.ytimg.com/vi/jkMAv5hM0JA/hqdefault.jpg",
+      "publishedAt": "2026-12-17T16:44:07.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=jkMAv5hM0JA",
+      "captionFa": "در این ویدیو آخرین اخبار و تحولات دنیای هوش مصنوعی مرور می‌شود. موضوعاتی مانند مدل‌های جدید، مسائل مربوط به امنیت و قوانین جدید بررسی شده‌اند.",
+      "captionEn": "This video covers the latest news and developments in the world of AI. Topics such as new models, security issues, and new regulations are discussed.",
+      "category": "ai",
+      "processedAt": "2026-12-18T08:01:35.047Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "EDr0olzelCo",
+      "title": "Why Museums Don't Always Fix Cracked Frames",
+      "titleFa": "چرا موزه‌ها همیشه قاب‌های ترک‌خورده را تعمیر نمی‌کنند",
+      "channelName": "Adam Savage’s Tested",
+      "thumbnailUrl": "https://i.ytimg.com/vi/EDr0olzelCo/hqdefault.jpg",
+      "publishedAt": "2026-12-17T15:00:37.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EDr0olzelCo",
+      "captionFa": "آدام ساویج به بخش حفاظت قاب در موزه ملی هنر می‌رود تا هنر ظریف بازسازی، طلاکاری و ارسال قاب‌های عتیقه موزه را بیاموزد. اریک مایکل تولف‌سون، متخصص حفاظت قاب، علم تثبیت قاب‌های ظریف و بسته‌بندی نقاشی‌ها را توضیح می‌دهد و روش سنتی طلاکاری با ورق طلا را به نمایش می‌گذارد. در نهایت آدام خودش تلاش می‌کند تا یک ورق طلای پانصد نانومتری را برش دهد و بگذارد.",
+      "captionEn": "Adam Savage visits the frame conservation department at the National Gallery of Art to learn the delicate craft of restoring, gilding, and shipping antique museum frames. Frame conservator Eric Michael Tollefson demonstrates the science of stabilizing delicate frames, packing international loans, and traditional water gilding using real gold leaf. Adam also gets to try cutting and laying a 500-nanometer-thick gold leaf himself.",
+      "category": "general",
+      "processedAt": "2026-12-18T08:01:58.180Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "aCTQE97erXo",
+      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+      "titleFa": "تغییر سبک ژانر و بازآفرینی موزیک‌ها | آموزش کار با Lyria 4 (قسمت ۳)",
+      "channelName": "Google DeepMind",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
+      "publishedAt": "2026-12-17T12:10:42.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=aCTQE97erXo",
+      "captionFa": "در این قسمت از مجموعه آموزشی Lyria 4، نحوه تغییر ژانر، بازآفرینی تنظیم‌ها و تبدیل ترک‌های صوتی با حفظ ایده‌های اصلی موسیقی آموزش داده می‌شود. کارشناسان گوگل دیپ‌مایند نشان می‌دهند که چگونه می‌توان بدون داشتن فایل‌های اصلی، ترک‌ها را به سبک‌های مختلف تبدیل کرد. این ابزار برای ارائه کنترل بیشتر به موزیسین‌ها و با رویکردی مسئولانه توسعه یافته است.",
+      "captionEn": "In this episode of How to with Lyria 4, creative technologist Arlander and research engineer Andrea demonstrate how to swap genres, restyle arrangements, and transform tracks while preserving core musical ideas. They show how to turn a track into early 2000s Jungle and a classical arrangement without original working files. Lyria is built responsibly to support human creativity with safeguards and watermarking.",
+      "category": "ai",
+      "processedAt": "2026-12-18T08:01:44.553Z",
+      "captionFromDescription": true
+    },
     {
       "id": "5smO2XBzZ7Q",
       "title": "Proton VPN vs NordVPN - Is there a NEW best VPN?",
@@ -86,6 +156,20 @@
       "captionFromDescription": true
     },
     {
+      "id": "QOscc5DLlRQ",
+      "title": "Let's See What AI Can Do Today",
+      "titleFa": "بیایید ببینیم هوش مصنوعی امروز چه کارهایی می‌تواند انجام دهد",
+      "channelName": "Matt Wolfe",
+      "thumbnailUrl": "https://i.ytimg.com/vi/QOscc5DLlRQ/hqdefault.jpg",
+      "publishedAt": "2026-12-17T01:23:33.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=QOscc5DLlRQ",
+      "captionFa": "در این ویدیو به بررسی و آزمایش ابزارهای جدید هوش مصنوعی در زمان واقعی می‌پردازیم. آخرین اخبار دنیای فناوری مرور شده و آزمایش‌های عجیب و جالبی انجام خواهد شد. این کاوش بدون سناریوی از پیش تعیین شده و بر پایه کنجکاوی و تکنولوژی شکل گرفته است.",
+      "captionEn": "In this video, we explore and test new AI tools in real time. We review the latest tech news, react to videos, and dive into weird experiments with no predetermined script. It is an exploration driven purely by curiosity, technology, and a bit of chaos.",
+      "category": "ai",
+      "processedAt": "2026-12-18T08:01:28.628Z",
+      "captionFromDescription": true
+    },
+    {
       "id": "zJ9SMUfj66A",
       "title": "Are we blocking chips or not?",
       "titleFa": "آیا داریم فروش چیپ‌ها را مسدود می‌کنیم یا نه؟",
@@ -97,6 +181,34 @@
       "captionEn": "This video covers the latest tech news, including discussions about potential Nvidia chip sales to China. It also explores GPT-6.3 Astra demos and an issue involving LG TVs.",
       "category": "hardware",
       "processedAt": "2026-12-17T15:21:16.532Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "j2OwxOGwadU",
+      "title": "This solution defies* expectations",
+      "titleFa": "این راه‌حل انتظارات را به چالش می‌کشد",
+      "channelName": "3Blue1Brown",
+      "thumbnailUrl": "https://i.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
+      "publishedAt": "2026-12-16T22:51:55.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+      "captionFa": "این ویدیو به بررسی یک پازل ریاضی جالب و استفاده هوشمندانه از خطی بودن امید ریاضی می‌پردازد. در طول این بررسی، مفاهیم ریاضی مرتبط با حل این معما به صورت تصویری توضیح داده می‌شوند. در پایان نیز چالش‌های بیشتری برای تفکر بیشتر مطرح می‌گردد.",
+      "captionEn": "This video explores an interesting math puzzle and the clever use of linearity of expectations. Throughout the analysis, mathematical concepts related to solving the puzzle are explained visually. At the end, additional challenges are presented for further thought.",
+      "category": "science",
+      "processedAt": "2026-12-18T08:02:11.575Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "FKPw0JcmFrE",
+      "title": "Smartphone Awards 2026!",
+      "titleFa": "جوایز گوشی‌های هوشمند ۲۰۲۶!",
+      "channelName": "MKBHD",
+      "thumbnailUrl": "https://i.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg",
+      "publishedAt": "2026-12-16T22:47:30.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
+      "captionFa": "در این ویدیو، بهترین و بدترین گوشی‌های هوشمند سال ۲۰۲۶ بررسی و جوایز آن‌ها در دسته‌های مختلف مانند بهترین دوربین، بهترین گوشی تاشو، بهترین باتری و گوشی سال اهدا می‌شود. این بررسی شامل دسته‌بندی‌های گوناگونی برای انتخاب برترین‌ها و ناامیدکننده‌ترین محصولات بازار است.",
+      "captionEn": "In this video, the best and worst smartphones of 2026 are reviewed and awarded across various categories such as best camera, best foldable, best battery, and phone of the year. The review covers multiple segments to highlight the top performers and the biggest disappointments in the market.",
+      "category": "hardware",
+      "processedAt": "2026-12-18T08:02:02.437Z",
       "captionFromDescription": true
     },
     {
@@ -128,6 +240,20 @@
       "captionFromDescription": true
     },
     {
+      "id": "LMPo_oh-T1U",
+      "title": "ChatGPT Just Changed How I Use My Computer",
+      "titleFa": "چت‌جی‌پی‌تی روش استفاده من از کامپیوتر را تغییر داد",
+      "channelName": "Matt Wolfe",
+      "thumbnailUrl": "https://i.ytimg.com/vi/LMPo_oh-T1U/hqdefault.jpg",
+      "publishedAt": "2026-12-16T19:58:28.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=LMPo_oh-T1U",
+      "captionFa": "در این ویدیو بررسی می‌شود که چگونه ابزار جدید OpenAI نحوه تعامل و کار با کامپیوتر را دگرگون کرده است. قابلیت‌های Skydive نشان داده می‌شود و تاثیر آن بر آینده استفاده از کامپیوتر مورد بحث قرار می‌گیرد.",
+      "captionEn": "This video explores how OpenAI's new tool has fundamentally changed the way we interact with and use our computers. It covers the capabilities of Skydive and discusses its impact on the future of computing.",
+      "category": "ai",
+      "processedAt": "2026-12-18T08:01:31.495Z",
+      "captionFromDescription": true
+    },
+    {
       "id": "faQtgeFNWcc",
       "title": "Scaling Capacity for Data Center Demand with Automated Coil Coating",
       "titleFa": "مقیاس‌دهی ظرفیت برای تقاضای Data Center با پوشش خودکار کویل",
@@ -139,6 +265,20 @@
       "captionEn": "As demand for data center cooling systems continued to rise, Modexus Solutions reevaluated its manual processes to scale production capacity. By introducing FANUC robotics at its facility, the company increased throughput and maintained quality standards for critical heat transfer equipment. This automation solution helps protect commercial and industrial coils from corrosion and decay.",
       "category": "robotics",
       "processedAt": "2026-12-17T15:20:26.190Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "a22ukUDFHgY",
+      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+      "titleFa": "ویرایش ساقه ها و گسترش ترک ها | آموزش کار با Lyria 4 (قسمت دوم)",
+      "channelName": "Google DeepMind",
+      "thumbnailUrl": "https://i.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
+      "publishedAt": "2026-12-16T18:15:50.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+      "captionFa": "در این ویدیو از کانال Google DeepMind، نحوه ویرایش ساقه ها، گسترش تنظیمات و اصلاح صوتی در Lyria 4 بدون آسیب به میکس آموزش داده می‌شود. کارشناسان نشان می‌دهند که چگونه عناصر خاص صوتی را ایزوله کرده و تغییرات دقیقی روی لایه های مختلف آهنگ اعمال کنید. این ابزار برای ارائه کنترل عمیق تر در استودیو و در عین حال حفظ خلاقیت انسانی طراحی شده است.",
+      "captionEn": "In this video from Google DeepMind, learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. Creative technologists demonstrate how to isolate specific stem elements and make precise, targeted changes to individual song layers. Lyria 4 is built to give musicians deeper studio control while supporting human creativity.",
+      "category": "ai",
+      "processedAt": "2026-12-18T08:01:49.040Z",
       "captionFromDescription": true
     },
     {
@@ -198,6 +338,20 @@
       "captionFromDescription": true
     },
     {
+      "id": "rx0f0NjjPQg",
+      "title": "ScrapingBee review | Web scraping features, pricing and demo",
+      "titleFa": "بررسی ScrapingBee | ویژگی‌های وب اسکرپینگ، قیمت‌گذاری و دمو",
+      "channelName": "Cybernews",
+      "thumbnailUrl": "https://i.ytimg.com/vi/rx0f0NjjPQg/hqdefault.jpg",
+      "publishedAt": "2026-12-16T14:00:37.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rx0f0NjjPQg",
+      "captionFa": "در این ویدیو، ابزار ScrapingBee و قابلیت‌های وب اسکرپینگ و هوش مصنوعی آن از جمله مدیریت پروکسی و استخراج خودکار داده‌ها بررسی می‌شود. همچنین با مرور داشبورد، نحوه جمع‌آوری داده‌های وبسایت نمایش داده شده و قیمت‌گذاری آن تحلیل می‌گردد. این بررسی به شما کمک می‌کند تا تصمیم بگیرید آیا استفاده از ScrapingBee ارزش سرمایه‌گذاری را دارد یا خیر.",
+      "captionEn": "In this video, we review ScrapingBee and explore its web scraping and AI web scraping capabilities, from proxy management to automated data extraction. We also walk through the dashboard, demonstrate how to collect website data, and break down the pricing to help you decide if it is worth the investment.",
+      "category": "software",
+      "processedAt": "2026-12-18T08:02:17.890Z",
+      "captionFromDescription": true
+    },
+    {
       "id": "ePvpdsQUFqQ",
       "title": "Why Distributed Systems Crash Under Load (The Microsoft Bug) - Computerphile",
       "titleFa": "چرا سیستم‌های توزیع‌شده تحت بار از کار می‌افتند (باگ Microsoft)",
@@ -223,6 +377,48 @@
       "captionEn": "In this video from PRO Robots, we explore the most incredible robots, artificial intelligence breakthroughs, and future technologies showcased at GITEX Global 2026. Dubai is planning to deploy 200,000 robots by 2032, featuring AI-powered police robots, flying taxis, humanoid robots, and self-driving cars. Discover how everyday life is changing as Dubai builds one of the most futuristic cities on Earth.",
       "category": "robotics",
       "processedAt": "2026-12-17T15:20:12.964Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "kqsnjxIbCTg",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "titleFa": "ساخت یک ترک با صدا و ویرایش متن | راهنمای استفاده از Lyria 4 (قسمت ۱)",
+      "channelName": "Google DeepMind",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
+      "publishedAt": "2026-12-16T12:05:24.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "captionFa": "در این ویدیو از Google DeepMind، نحوه ساخت یک ترک موسیقی از روی فایل صوتی، ویرایش متن ترانه و ترجمه خطوط آوایی با استفاده از Lyria 4 آموزش داده می‌شود. کارشناسان نشان می‌دهند که چگونه با استفاده از مرجع صوتی و کنترل‌های محلی، می‌توانید متن‌های خاص را بدون به هم خوردن ملودی و ترک اصلی تغییر دهید. این ابزار به منظور پشتیبانی از خلاقیت انسان و ارائه کنترل عمیق‌تر در استودیو توسعه یافته است.",
+      "captionEn": "In this video from Google DeepMind, learn how to build a track from audio, edit lyrics, and translate vocal lines using Lyria 4. Creative experts demonstrate how to adjust specific lyrics and translate lines while keeping the melody and surrounding track intact. Lyria is designed to give musicians deeper studio control while responsibly supporting human creativity.",
+      "category": "ai",
+      "processedAt": "2026-12-18T08:01:53.658Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "6a7DZhP2QOE",
+      "title": "The BEST ExpressVPN coupon code | Grab an EXCLUSIVE Holiday deal!",
+      "titleFa": "بهترین کد تخفیف ExpressVPN | دریافت یک معامله انحصاری تعطیلات!",
+      "channelName": "Cybernews",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6a7DZhP2QOE/hqdefault.jpg",
+      "publishedAt": "2026-12-16T12:00:34.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6a7DZhP2QOE",
+      "captionFa": "در این ویدیو نحوه دریافت تخفیف انحصاری برای ExpressVPN و تفاوت‌های طرح‌های مختلف آن آموزش داده می‌شود. شما می‌توانید با استفاده از این کد تخفیف مناسب‌ترین طرح ExpressVPN را برای نیازهای خود انتخاب کنید.",
+      "captionEn": "In this video, you will learn how to get an exclusive discount on ExpressVPN and understand the differences between its various plans. The guide helps you choose the best ExpressVPN plan using a holiday coupon code.",
+      "category": "general",
+      "processedAt": "2026-12-18T08:02:21.615Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "f-Kp43p77PU",
+      "title": "iRESTORE Elite CHRISTMAS DEAL [iRESTORE Elite review]",
+      "titleFa": "تخفیف کریسمس iRESTORE Elite [بررسی iRESTORE Elite]",
+      "channelName": "Cybernews",
+      "thumbnailUrl": "https://i.ytimg.com/vi/f-Kp43p77PU/hqdefault.jpg",
+      "publishedAt": "2026-12-16T12:00:11.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=f-Kp43p77PU",
+      "captionFa": "در این ویدیو، کد تخفیف اختصاصی برای کلاه تراپی نور قرمز iRESTORE Elite ارائه شده و نحوه کارکرد آن برای ریزش مو بررسی می‌شود. همچنین ویژگی‌های کلیدی، نحوه استفاده روزانه و انتظار نتایج این محصول مورد بحث قرار می‌گیرد.",
+      "captionEn": "In this video, an exclusive discount code for the iRESTORE Elite red light therapy helmet is shared along with a review of how it works for hair loss. Key features, daily use, and expected results for this hair regrowth device are also discussed.",
+      "category": "hardware",
+      "processedAt": "2026-12-18T08:02:24.910Z",
       "captionFromDescription": true
     },
     {
@@ -2774,34 +2970,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "x8bz5FTpo-Q",
-      "title": "Is it finally over?",
-      "titleFa": "آیا بالاخره تمام شد؟",
-      "channelName": "TechLinked",
-      "thumbnailUrl": "https://i.ytimg.com/vi/x8bz5FTpo-Q/hqdefault.jpg",
-      "publishedAt": "2026-12-01T03:21:42.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=x8bz5FTpo-Q",
-      "captionFa": "در این ویدیو از کانال TechLinked، آخرین اخبار فناوری شامل احتمال کاهش قیمت‌های RAM، حضور Jensen Huang در کنگره، و حواشی مربوط به پچ و نسخه PC بازی GTA 6 بررسی می‌شود. همچنین به معرفی مواردی مانند مجموعه اداری Quick توسط Amazon پرداخته شده است.",
-      "captionEn": "In this video from TechLinked, the latest tech news is covered, including the potential drop in RAM prices, Jensen Huang facing Congress, and the drama surrounding the GTA 6 patch and PC port. It also touches upon Amazon launching the Quick office suite and other quick bits.",
-      "category": "general",
-      "processedAt": "2026-12-01T09:29:29.367Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "Me_NU5PI8Vk",
-      "title": "The biggest launch in gaming history has one major flaw...",
-      "titleFa": "بزرگترین عرضه تاریخ بازی‌های ویدیویی یک نقص بزرگ دارد...",
-      "channelName": "Fireship",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Me_NU5PI8Vk/hqdefault.jpg",
-      "publishedAt": "2026-11-30T20:34:51.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
-      "captionFa": "بازی GTA VI به صورت انحصاری برای کنسول‌ها عرضه شد، بنابراین یک نوجوان ۱۵ ساله از Claude خواست تا یک نسخه لو رفته را روی PC اجرا کند. اما آیا این روش واقعاً کار می‌کند؟ در این ویدیو به بررسی این موضوع می‌پردازیم.",
-      "captionEn": "GTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive in.",
-      "category": "software",
-      "processedAt": "2026-12-01T09:29:24.895Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "xIISDN1iFe8",
       "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
       "titleFa": "هکاتون بازتولید کارآموزان ML در Neurips 2026: ساعات کاری Modal",
@@ -2970,20 +3138,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "KGA7B_c_S4s",
-      "title": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
-      "titleFa": "عرضه اولیه سهام Anthropic و انتشار GPT 6.2 Astra، اما داستان بزرگتری در جریان است",
-      "channelName": "AI Explained",
-      "thumbnailUrl": "https://i.ytimg.com/vi/KGA7B_c_S4s/hqdefault.jpg",
-      "publishedAt": "2026-11-19T20:03:10.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
-      "captionFa": "در این ویدیو به بررسی مدل‌های جدید هوش مصنوعی مانند GPT 6.2 Astra و پیشرفت‌های سریع Gemini پرداخته می‌شود. همچنین موضوعاتی چون عرضه اولیه سهام Anthropic، عوامل محرک بهبود مدل‌ها و میزان نزدیک شدن هوش مصنوعی به خودکارسازی پژوهش‌های خودش مورد بحث قرار می‌گیرد.",
-      "captionEn": "This video covers the latest AI developments, including GPT 6.2 Astra, Gemini's rapid progress, and Anthropic's IPO. It also explores what drives model improvement and how close AI is to automating AI research.",
-      "category": "ai",
-      "processedAt": "2026-11-20T02:29:14.554Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "io7qhEjJoik",
       "title": "What a Squirrel Knows That Language Models Skip (Michael Tomasello)",
       "titleFa": "چیزی که یک سنجاب می‌داند و Language Models از آن غافلند (Michael Tomasello)",
@@ -3023,20 +3177,6 @@
       "captionEn": "This video explores the concepts and code behind Principal Component Analysis (PCA). It covers how to understand and implement this important statistical technique.",
       "category": "ai",
       "processedAt": "2026-11-20T02:31:29.532Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "9v4-zTODZWE",
-      "title": "The End of an Era: Jensen Huang",
-      "titleFa": "پایان یک دوران: Jensen Huang",
-      "channelName": "sentdex",
-      "thumbnailUrl": "https://i.ytimg.com/vi/9v4-zTODZWE/hqdefault.jpg",
-      "publishedAt": "2026-11-15T15:56:26.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=9v4-zTODZWE",
-      "captionFa": "این ویدیو به بررسی خبرهای مربوط به استعفای Jensen Huang، مدیرعامل NVIDIA، و حواشی پیرامون آن می‌پردازد. موضوعاتی نظیر اتهامات جاسوسی مرتبط با چین و واکنش وزارت دادگستری آمریکا در این ویدیو بررسی شده‌اند.",
-      "captionEn": "This video explores the news surrounding the resignation of NVIDIA CEO Jensen Huang and the controversies. Topics such as alleged Chinese spy plots and the response from the U.S. Department of Justice are discussed.",
-      "category": "ai",
-      "processedAt": "2026-11-20T02:30:45.010Z",
       "captionFromDescription": true
     },
     {
