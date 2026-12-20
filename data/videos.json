@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-19T14:04:10.367Z",
+  "generatedAt": "2026-12-20T07:40:00.573Z",
   "videos": [
+    {
+      "id": "EfQBoVmV-Xw",
+      "title": "Every Other Laptop is WEAK",
+      "titleFa": "سایر لپ‌تاپ‌ها ضعیف هستند",
+      "channelName": "Linus Tech Tips",
+      "thumbnailUrl": "https://i.ytimg.com/vi/EfQBoVmV-Xw/hqdefault.jpg",
+      "publishedAt": "2026-12-19T17:02:56.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=EfQBoVmV-Xw",
+      "captionFa": "لپ‌تاپ‌های مقاوم و سخت‌جان دیگر به سختی پیدا می‌شوند و گزینه‌های موجود چندان خوب نیستند. در این ویدیو، تیم با همکاری شرکت Framework یک لپ‌تاپ ماژولار و قابل ارتقای Framework 16 مقاوم و سفارشی‌سازی‌شده طراحی می‌کند.",
+      "captionEn": "Rugged and indestructible laptops are hard to find nowadays, but Dan desperately needs a good one. In this video, the team collaborates with Framework to design a custom, highly modular, and rugged Framework 16 laptop.",
+      "category": "hardware",
+      "processedAt": "2026-12-20T07:40:00.572Z",
+      "captionFromDescription": true
+    },
     {
       "id": "y6YW2kElKjQ",
       "title": "New Chinese Military Robots at Airshow China 2026",
@@ -2981,20 +2995,6 @@
       "captionEn": "This video covers the Neurips2026 ML Intern Repro Hackathon along with Mirendil office hours. Participants discuss technical details and project challenges during the session.",
       "category": "ai",
       "processedAt": "2026-12-03T10:07:59.561Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "xIISDN1iFe8",
-      "title": "Neurips2026 ML Intern Repro Hackathon: Modal Office Hours",
-      "titleFa": "هکاتون بازتولید کارآموزان ML در Neurips 2026: ساعات کاری Modal",
-      "channelName": "Hugging Face",
-      "thumbnailUrl": "https://i.ytimg.com/vi/xIISDN1iFe8/hqdefault.jpg",
-      "publishedAt": "2026-11-30T19:17:07.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=xIISDN1iFe8",
-      "captionFa": "این ویدیو مربوط به جلسات ساعات کاری Modal برای هکاتون بازتولید یادگیری ماشین کارآموزان Neurips 2026 است. شرکت‌کنندگان در این رویداد می‌توانند نکات و راهنمایی‌های لازم را دریافت کنند.",
-      "captionEn": "This video covers the Modal office hours for the Neurips 2026 ML Intern Repro Hackathon. Participants can get guidance and tips regarding the event.",
-      "category": "ai",
-      "processedAt": "2026-12-01T09:29:11.262Z",
       "captionFromDescription": true
     },
     {
