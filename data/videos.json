@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-22T19:00:03.577Z",
+  "generatedAt": "2026-12-23T08:24:29.066Z",
   "videos": [
+    {
+      "id": "VkgAyJrsYdA",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "titleFa": "بازایابی موقعیت بومی برای Sparse Attention [بررسی مقاله]",
+      "channelName": "Yannic Kilcher",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VkgAyJrsYdA/hqdefault.jpg",
+      "publishedAt": "2026-12-22T20:26:15.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "captionFa": "در این ویدیو به بررسی مقاله‌ای درباره Native Position Reindexing برای Sparse Attention پرداخته می‌شود. این پژوهش نشان می‌دهد که چگونه می‌توان فاصله‌های موقعیتی را با Sparse Attention هم‌طراحی کرد تا تعاملات بلندمدت و کوتاه‌مدت بهینه‌سازی شوند. این روش به کوئری‌ها اجازه می‌دهد تا توکن‌های انتخاب‌شده را با موقعیت‌های متوالی در طول آموزش و استنتاج دریافت کنند.",
+      "captionEn": "This video reviews a research paper on Native Position Reindexing for Sparse Attention. The study discusses how positional distances should be co-designed with sparse attention to optimize long-range and short-range interactions. It explains a native position reindexing approach that limits relative distances to the attention budget rather than the full sequence.",
+      "category": "ai",
+      "processedAt": "2026-12-23T08:24:22.114Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "aPqG5OIbiJo",
+      "title": "Anthropic's best model now comes with a very long naughty list...",
+      "titleFa": "بهترین مدل Anthropic اکنون دارای یک لیست بلند از نبایدها است...",
+      "channelName": "Fireship",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg",
+      "publishedAt": "2026-12-22T20:12:56.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "captionFa": "شرکت Anthropic مدل‌های Opus و Sonnet 5.6 را عرضه کرده است و در این ویدیو بررسی می‌کنیم که این مدل‌های جدید چه کارهایی می‌توانند انجام دهند، چه مواردی را انجام نمی‌دهند و آیا قادر به ساخت یک اسب هستند یا خیر.",
+      "captionEn": "Anthropic just dropped Opus and Sonnet 5.6, so let's look at what the new models can do, the growing list of things they refuse to do, and if it can build a horse.",
+      "category": "ai",
+      "processedAt": "2026-12-23T08:24:29.064Z",
+      "captionFromDescription": true
+    },
     {
       "id": "8xNNxHpP9Hw",
       "title": "Why do toilet paper dispensers have to be so boring",
@@ -237,6 +265,20 @@
       "captionEn": "It used to be simple to back up your Windows PC, but Microsoft made it harder to sell their own solutions. This video explores how users can take back control and keep their data safe using alternative local and cloud backup software.",
       "category": "software",
       "processedAt": "2026-12-22T18:59:45.411Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "aDytd1idg4k",
+      "title": "Meet the Artist Behind Our Favorite Tested T-Shirt!",
+      "titleFa": "آشنایی با هنرمند پشت تی‌شرت محبوب Tested!",
+      "channelName": "Adam Savage’s Tested",
+      "thumbnailUrl": "https://i.ytimg.com/vi/aDytd1idg4k/hqdefault.jpg",
+      "publishedAt": "2026-12-21T15:00:37.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=aDytd1idg4k",
+      "captionFa": "هنرمند و طراح وسایل نقلیه، Nicolas Bannister، به کارگاه Adam Savage سر می‌زند تا درباره کتاب‌های هنری، آثار انیمیشن و تأثیرات دوران کودکی‌اش صحبت کند. او فرآیند خلق سبک خاص خود، از جمله طراحی تی‌شرت معروف Tested را شرح می‌دهد و یک مجله کمیک فرانسوی قدیمی را به عنوان هدیه به آدام تقدیم می‌کند.",
+      "captionEn": "Artist and vehicle designer Nicolas Bannister visits Adam Savage's shop to discuss his art books, animation work, and the childhood influences behind his signature style. He breaks down the process of creating his iconic designs, including the tested shirt, and surprises Adam with a vintage French comic magazine.",
+      "category": "general",
+      "processedAt": "2026-12-23T08:24:24.540Z",
       "captionFromDescription": true
     },
     {
@@ -3026,20 +3068,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "XzRPsWW4ROQ",
-      "title": "How to Secure AI Agents with OpenShell | Nemotron Labs",
-      "titleFa": "چگونه ایجنت‌های هوش مصنوعی را با OpenShell ایمن کنیم | Nemotron Labs",
-      "channelName": "NVIDIA Developer",
-      "thumbnailUrl": "https://i.ytimg.com/vi/XzRPsWW4ROQ/hqdefault.jpg",
-      "publishedAt": "2026-12-04T05:41:33.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=XzRPsWW4ROQ",
-      "captionFa": "ایجنت‌های خودمختار که برای انجام کارهای پیچیده ساعت‌ها اجرا می‌شوند، نیازمند نظارت و کنترل‌های خارجی هستند. در این ویدیو، مهندسان NVIDIA درباره معماری مرجع OpenShell برای ایمن‌سازی، نظارت و اجرای ایجنت‌های امن گفتگو می‌کنند. این معماری شامل زمان اجرای امن OpenShell، پردازنده‌های NVIDIA Vera، و سایر فناوری‌هاست.",
-      "captionEn": "Autonomous agents that run for complex tasks need governance and controls outside the agent itself. This livestream discusses the NVIDIA OpenShell Reference Architecture for containing, observing, and enforcing safe agents. Learn how OpenShell components enforce identity, policy, and audit for every agent action.",
-      "category": "ai",
-      "processedAt": "2026-12-05T00:57:27.182Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "UqHyjMF1FNo",
       "title": "Distill World Models for Faster Inference with NVIDIA Cosmos | Cosmos Lab",
       "titleFa": "تقطیر مدل‌های جهانی برای استنتاج سریع‌تر با NVIDIA Cosmos | آزمایشگاه Cosmos",
@@ -3401,20 +3429,6 @@
       "captionEn": "In this video, a fully automatic Mansplainer system is introduced and reviewed. This project has been developed using technology and AI tools. Details about its construction and functionality are explained in the video.",
       "category": "ai",
       "processedAt": "2026-11-20T02:28:54.062Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "Dr6jw-WAd9E",
-      "title": "Traditional X-Mas Stream",
-      "titleFa": "استریم سنتی کریسمس",
-      "channelName": "Yannic Kilcher",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Dr6jw-WAd9E/hqdefault.jpg",
-      "publishedAt": "2025-12-29T03:44:20.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=Dr6jw-WAd9E",
-      "captionFa": "در این ویدیو استریم سنتی کریسمس برگزار می شود. این برنامه شامل گفتگو و بررسی موضوعات مختلف است. طرفداران کانال از این رویداد زنده لذت خواهند برد.",
-      "captionEn": "This video features the traditional Christmas stream. The session includes chatting and discussing various topics. Channel fans will enjoy this live event.",
-      "category": "ai",
-      "processedAt": "2026-11-20T02:28:56.481Z",
       "captionFromDescription": true
     },
     {
