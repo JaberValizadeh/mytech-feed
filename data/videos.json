@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:23:52.737Z",
+  "generatedAt": "2026-12-27T04:00:10.962Z",
   "videos": [
     {
       "id": "itu5NpIFZu0",
@@ -3110,17 +3110,17 @@
       "captionFromDescription": true
     },
     {
-      "id": "UqHyjMF1FNo",
-      "title": "Distill World Models for Faster Inference with NVIDIA Cosmos | Cosmos Lab",
-      "titleFa": "تقطیر مدل‌های جهانی برای استنتاج سریع‌تر با NVIDIA Cosmos | آزمایشگاه Cosmos",
-      "channelName": "NVIDIA Developer",
-      "thumbnailUrl": "https://i.ytimg.com/vi/UqHyjMF1FNo/hqdefault.jpg",
-      "publishedAt": "2026-12-02T17:32:30.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=UqHyjMF1FNo",
-      "captionFa": "در این ویدیو نحوه تقطیر مدل‌های جهانی برای تولید سریع‌تر تصویر و ویدیو و شبیه‌سازی استریم تعاملی با استفاده از NVIDIA Cosmos آموزش داده می‌شود. مفاهیم تقطیر مرحله‌ای و علّی و نحوه حفظ کیفیت با گام‌های کمتر نویززدایی بررسی خواهند شد. همچنین چالش‌های مربوط به تقطیر مدل‌های جهانی چندوجهی مورد بحث قرار می‌گیرد.",
-      "captionEn": "Learn how to distill world models for faster image and video generation and interactive streaming simulation with NVIDIA Cosmos. The video explains step distillation and causal distillation, discussing how to preserve quality with fewer denoising steps and adapt models for interactive streaming. It also addresses the additional challenges of distilling multimodal world models.",
+      "id": "H7NiLX_BuMQ",
+      "title": "What’s New at AssemblyAI: November 2026 Updates",
+      "titleFa": "اخبار جدید AssemblyAI: به‌روزرسانی‌های نوامبر 2026",
+      "channelName": "AssemblyAI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/H7NiLX_BuMQ/hqdefault.jpg",
+      "publishedAt": "2026-12-04T17:07:06.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=H7NiLX_BuMQ",
+      "captionFa": "در این ویدیو تمام قابلیت‌ها و مدل‌های جدید عرضه شده توسط AssemblyAI در نوامبر 2026 مرور شده است. این به‌روزرسانی‌ها شامل مدل‌های جدید STT-3.7، بهبودهای Medical Mode و حالت Vet در بخش بتا، و همچنین سرور MCP برای ایجنت‌ها می‌شود. علاوه بر این، سرعت Sync API دو برابر شده و مدل‌های جدیدی به LLM Gateway اضافه شده است.",
+      "captionEn": "This video covers everything shipped by AssemblyAI in November 2026 in 90 seconds. Key updates include the new AssemblyAI-STT-3.7 models, improvements to Medical Mode and the beta release of Vet Mode, the new MCP server for agents, and a faster Sync API. Additional updates feature text-to-speech models, new additions to LLM Gateway, and dashboard improvements.",
       "category": "ai",
-      "processedAt": "2026-12-03T10:08:36.856Z",
+      "processedAt": "2026-12-27T04:00:10.960Z",
       "captionFromDescription": true
     },
     {
