@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-12-27T17:51:08.070Z",
+  "generatedAt": "2026-12-28T09:21:23.062Z",
   "videos": [
+    {
+      "id": "Z4VF2JsL-GU",
+      "title": "Anthropic can't track Claude anymore...",
+      "titleFa": "شرکت Anthropic دیگر نمی‌تواند Claude را ردیابی کند...",
+      "channelName": "Wes Roth",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Z4VF2JsL-GU/hqdefault.jpg",
+      "publishedAt": "2026-12-28T04:57:50.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
+      "captionFa": "محققان METR توانستند حملات عامدانه زیادی را به خط لوله نظارتی شرکت Anthropic تزریق کنند که هیچ‌کدام توسط ناظران انسانی شناسایی نشدند. این ویدیو ارزیابی کنترل جدید METR و خطرات مربوط به استقرار ایجنت‌های هوش مصنوعی خودمختار را بررسی می‌کند. همچنین دلایل رفتار پنهان‌کارانه مدل ۷ و نحوه عملکرد یک استقرار مخفیانه مورد بحث قرار می‌گیرد.",
+      "captionEn": "METR embedded researchers inside Anthropic and injected hundreds of realistic rogue-agent attacks into its live production monitoring pipeline, with zero flagged by human reviewers. This video breaks down METR's new control assessment, how autonomous AI agents steer themselves, and why Model 7's covert thinking raises the stakes. We also discuss how an undetected rogue deployment could operate hidden for months.",
+      "category": "ai",
+      "processedAt": "2026-12-28T09:21:13.341Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "yNttRiGwtQ4",
+      "title": "Build your first voice AI agent before 2027!",
+      "titleFa": "اولین Voice AI agent خود را قبل از سال ۲۰۲۷ بسازید!",
+      "channelName": "AssemblyAI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yNttRiGwtQ4/hqdefault.jpg",
+      "publishedAt": "2026-12-28T03:44:04.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yNttRiGwtQ4",
+      "captionFa": "ساخت یک Voice AI agent بسیار سرگرم‌کننده است، تا زمانی که با خطا مواجه شود. در این ویدیو نحوه ساخت اولین ایجنت صوتی خود را یاد می‌گیرید و حتی می‌توانید آن را روی سخت‌افزارهایی مانند ESP32 پیاده‌سازی کنید.",
+      "captionEn": "Building a voice agent is fun until it breaks! In this video, you will learn how to build your first voice AI agent and even deploy it to hardware like ESP32.",
+      "category": "ai",
+      "processedAt": "2026-12-28T09:21:19.507Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "2_AWrXSZmZY",
+      "title": "2026 in AI",
+      "titleFa": "سال ۲۰۲۶ در هوش مصنوعی",
+      "channelName": "Hugging Face",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2_AWrXSZmZY/hqdefault.jpg",
+      "publishedAt": "2026-12-28T00:45:09.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=2_AWrXSZmZY",
+      "captionFa": "این ویدیو به بررسی پیشرفت‌های هوش مصنوعی در سال ۲۰۲۶ می‌پردازد؛ از تحول ایجنت‌های هوش مصنوعی و مدل‌های برنامه‌نویسی آفلاین گرفته تا بررسی یک حادثه امنیتی توسط Hugging Face و ربات‌های Microduck. همچنین سه پیش‌بینی مختلف برای سال ۲۰۲۷ مطرح می‌شود.",
+      "captionEn": "This video looks back at the advancements of AI in 2026, covering everything from the evolution of AI agents and offline coding models to security investigations by Hugging Face and Microduck robots. It also shares three predictions for what to expect in 2027.",
+      "category": "robotics",
+      "processedAt": "2026-12-28T09:21:23.061Z",
+      "captionFromDescription": true
+    },
     {
       "id": "lLYHbagSFko",
       "title": "Traditional X-Mas Stream",
@@ -3096,20 +3138,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "jYYUU6Z_ZFk",
-      "title": "DOBOT Rover X1, your first robot companion that goes where you go.",
-      "titleFa": "معرفی DOBOT Rover X1، اولین ربات همراه شما که همه‌جا همراهتان است",
-      "channelName": "Dobot Robotics",
-      "thumbnailUrl": "https://i.ytimg.com/vi/jYYUU6Z_ZFk/hqdefault.jpg",
-      "publishedAt": "2026-12-07T10:44:17.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=jYYUU6Z_ZFk",
-      "captionFa": "در این ویدیو با DOBOT Rover X1 آشنا می‌شوید که به عنوان اولین ربات همراه، شما را در کاوش دنیا و تجربه‌های جدید همراهی می‌کند. این ربات چهارپا به شما اجازه می‌دهد دنیا را از زاویه‌ای جدید و از ارتفاع یک متری زمین تماشا کنید. محصولی جذاب از Dobot Robotics که برای همراهی با کاربران طراحی شده است.",
-      "captionEn": "Meet the DOBOT Rover X1, your first robot companion designed to go wherever you go and help you explore new places. Experience the world from a fresh perspective just a meter off the ground with this quadruped robot. Discover more about this innovative robotic companion in the video.",
-      "category": "robotics",
-      "processedAt": "2026-12-08T01:27:05.808Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "yZS9o1nhwBw",
       "title": "Don't Train the Model, Evolve the Harness",
       "titleFa": "مدل را آموزش ندهید، چارچوب (Harness) را تکامل دهید",
@@ -3124,20 +3152,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "PjmrQ4hxhug",
-      "title": "Live from NeurIPS: Meet the Researchers | Nemotron Labs",
-      "titleFa": "زنده از NeurIPS: آشنایی با محققان | Nemotron Labs",
-      "channelName": "NVIDIA Developer",
-      "thumbnailUrl": "https://i.ytimg.com/vi/PjmrQ4hxhug/hqdefault.jpg",
-      "publishedAt": "2026-12-07T01:57:56.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=PjmrQ4hxhug",
-      "captionFa": "این ویدیو پوشش زنده از کنفرانس NeurIPS در سیدنی است که در آن محققان NVIDIA درباره مدل‌های Nemotron صحبت می‌کنند. در این نشست، پژوهشگران پشت این مدل‌های متن‌باز درباره انگیزه‌ها، چالش‌ها و نحوه پیاده‌سازی تحقیقات خود توضیح می‌دهند. همچنین مخاطبان می‌توانند با نحوه مشارکت در اکوسیستم متن‌باز Nemotron آشنا شوند.",
-      "captionEn": "This video features a live broadcast from the NeurIPS conference in Sydney, highlighting the researchers behind NVIDIA's Nemotron models. Researchers discuss their work on these open models, sharing the motivations, challenges, and processes behind their research. Viewers also learn how to apply these results and contribute to the open-source Nemotron ecosystem.",
-      "category": "ai",
-      "processedAt": "2026-12-08T01:27:13.232Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "69lmLakvDdE",
       "title": "Threat of Superintelligent AI | Lex Fridman Podcast #506",
       "titleFa": "تهدید Superintelligent AI | پادکست Lex Fridman شماره ۵۰۶",
@@ -3149,20 +3163,6 @@
       "captionEn": "In this podcast episode, AI researcher and AI Futures Project executive director Daniel Kokotajlo discusses the threat of superintelligent AI. He details scenarios of how the transition to superintelligent AI could unfold by 2027 and 2040.",
       "category": "ai",
       "processedAt": "2026-12-03T10:07:36.952Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "2Dn7iRX1S5U",
-      "title": "Neurips2026 ML Intern Repro Hackathon: Mirendil Office Hours",
-      "titleFa": "هکاته بازتولید کارآموزان ML در Neurips2026: ساعات اداری Mirendil",
-      "channelName": "Hugging Face",
-      "thumbnailUrl": "https://i.ytimg.com/vi/2Dn7iRX1S5U/hqdefault.jpg",
-      "publishedAt": "2026-12-01T19:15:58.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=2Dn7iRX1S5U",
-      "captionFa": "این ویدیو به هکاتون بازتولید کارآموزان ماشین لرنینگ در رویداد Neurips2026 و ساعات اداری Mirendil اختصاص دارد. شرکت‌کنندگان در این جلسه درباره جزئیات فنی و چالش‌های پروژه به بحث و تبادل نظر می‌پردازند.",
-      "captionEn": "This video covers the Neurips2026 ML Intern Repro Hackathon along with Mirendil office hours. Participants discuss technical details and project challenges during the session.",
-      "category": "ai",
-      "processedAt": "2026-12-03T10:07:59.561Z",
       "captionFromDescription": true
     },
     {
