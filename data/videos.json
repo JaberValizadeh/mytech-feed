@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:39:46.475Z",
+  "generatedAt": "2026-12-30T02:47:23.203Z",
   "videos": [
     {
       "id": "3ENWTiXvEiI",
@@ -3023,48 +3023,6 @@
       "captionEn": "After years, our family LAN setup finally gets its first major upgrade. Courtesy of ASUS, we are testing their new Tandem OLED, 540Hz esports monitors to see if the jump in motion clarity and speed is actually game-changing.",
       "category": "hardware",
       "processedAt": "2026-12-09T14:27:05.012Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "Np09kWcQXzU",
-      "title": "Nano Banana 3: Built for creative work",
-      "titleFa": "نانو موز ۳: ساخته شده برای کارهای خلاقانه",
-      "channelName": "Google DeepMind",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Np09kWcQXzU/hqdefault.jpg",
-      "publishedAt": "2026-12-08T16:56:53.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=Np09kWcQXzU",
-      "captionFa": "مدل Nano Banana 3 فراتر از تولید تصویر تک‌مرحله‌ای عمل کرده و کنترل دستی روی تصاویر را به شما می‌دهد. این مدل اجزای مختلف تصویر را تشخیص می‌دهد تا بتوانید عناصر را جابه‌جا کنید، تغییر اندازه دهید یا جدا کنید. این ابزار در حال حاضر در سراسر محصولات Google مانند اپلیکیشن Gemini و Gemini API در حال عرضه است.",
-      "captionEn": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. The model understands the individual parts of your image, allowing you to isolate, move, or resize elements while maintaining consistency. It is now rolling out globally across various Google products including the Gemini app and API.",
-      "category": "ai",
-      "processedAt": "2026-12-09T14:26:38.514Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "4Y73OWDz3bc",
-      "title": "Designing 140,000 3D-Printed Faces for Wildwood",
-      "titleFa": "طراحی ۱۴۰,۰۰۰ چهره پرینت‌شده سه بعدی برای انیمیشن Wildwood",
-      "channelName": "Adam Savage’s Tested",
-      "thumbnailUrl": "https://i.ytimg.com/vi/4Y73OWDz3bc/hqdefault.jpg",
-      "publishedAt": "2026-12-08T16:00:07.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=4Y73OWDz3bc",
-      "captionFa": "در بخش Rapid Prototyping استودیوی LAIKA، آدام ساوج با هنرمندانی ملاقات می‌کند که مسئول طراحی و نقاشی مدل‌های دیجیتالی بودند که تبدیل به بیش از ۱۴۰,۰۰۰ چهره پرینت‌شده سه بعدی برای فیلم Wildwood شدند. این ویدیو فرآیند منحصربه‌فرد استودیوی LAIKA را برای ساخت یک چهره منحصربه‌فرد برای هر فریم از انیمیشن استاپ موشن نشان می‌دهد.",
-      "captionEn": "In LAIKA Studios' Rapid Prototyping department, Adam Savage meets artists responsible for designing and painting the digital models that became over 140,000 3D-printed faces for Wildwood. The video explores the studio's unique process for creating a distinct face for every single frame of stop-motion animation.",
-      "category": "hardware",
-      "processedAt": "2026-12-09T14:27:00.542Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "7lCL2P8krEc",
-      "title": "AI Inference Engineering Explained: What Happens Behind an LLM API Call?",
-      "titleFa": "مهندسی استنتاج هوش مصنوعی توضیح داده شد: پشت یک فراخوانی API مدل LLM چه می‌گذرد؟",
-      "channelName": "Krish Naik",
-      "thumbnailUrl": "https://i.ytimg.com/vi/7lCL2P8krEc/hqdefault.jpg",
-      "publishedAt": "2026-12-08T15:45:47.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=7lCL2P8krEc",
-      "captionFa": "در این ویدیو، مهندسی استنتاج هوش مصنوعی و نحوه اجرای کارآمد مدل‌های آموزش‌دیده در محیط تولید با تأخیر کم و بهره‌وری بالای GPU بررسی می‌شود. مباحثی مانند تفاوت آموزش و استنتاج، مسیر فراخوانی API، فازهای پیش پر و رمزگشایی، کش KV و تکنیک‌های بهینه‌سازی حافظه پوشش داده شده‌اند.",
-      "captionEn": "In this video, AI Inference Engineering is explained, detailing the discipline of running trained models efficiently in production with low latency and high GPU utilization. Topics include training versus inference, the journey of an API call, prefill versus decode phases, KV cache, and memory optimization techniques.",
-      "category": "ai",
-      "processedAt": "2026-12-09T14:26:44.853Z",
       "captionFromDescription": true
     },
     {
