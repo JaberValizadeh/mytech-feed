@@ -1,6 +1,62 @@
 {
-  "generatedAt": "2026-12-30T19:17:33.272Z",
+  "generatedAt": "2026-12-31T09:03:56.580Z",
   "videos": [
+    {
+      "id": "ATWGlP211no",
+      "title": "AI System Design Studio Launch For Community For FREE",
+      "titleFa": "راه‌اندازی استودیوی طراحی سیستم هوش مصنوعی به صورت رایگان برای جامعه",
+      "channelName": "Krish Naik",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ATWGlP211no/hqdefault.jpg",
+      "publishedAt": "2026-12-31T06:34:49.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ATWGlP211no",
+      "captionFa": "استودیوی طراحی سیستم هوش مصنوعی اکنون راه‌اندازی شده و برای تمام کاربران کاملاً رایگان است. این ویدیو همچنین اطلاعاتی درباره بوت‌کمپ کامل طراحی سیستم و زیرساخت هوش مصنوعی ارائه می‌دهد.",
+      "captionEn": "The AI System Design Studio is now live and completely free for the entire community. This video also introduces the upcoming Complete AI System Design and Infrastructure Bootcamp.",
+      "category": "ai",
+      "processedAt": "2026-12-31T09:03:42.725Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "gUOe-SmydV8",
+      "title": "AI News + Vibe Coding Games With Chat",
+      "titleFa": "اخبار هوش مصنوعی + کدنویسی تفننی بازی‌ها با چت",
+      "channelName": "Matt Wolfe",
+      "thumbnailUrl": "https://i.ytimg.com/vi/gUOe-SmydV8/hqdefault.jpg",
+      "publishedAt": "2026-12-31T02:40:45.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=gUOe-SmydV8",
+      "captionFa": "در این ویدیو به بررسی آخرین اخبار حوزه هوش مصنوعی پرداخته شده و نحوه ساخت و کدنویسی بازی‌های مختلف با استفاده از قابلیت چت به نمایش درآمده است. همچنین لینک‌های مربوط به بازی زامبی و شبیه‌ساز گرگ در گیت‌هاب قرار داده شده است.",
+      "captionEn": "This video covers the latest AI news and demonstrates vibe coding games using chat. Links to the Zombie Game and Wolf Simulator repositories on GitHub are also provided.",
+      "category": "ai",
+      "processedAt": "2026-12-31T09:03:38.325Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "6kRqlStNnzg",
+      "title": "Your GPU Has Secret Cores",
+      "titleFa": "کارت گرافیک شما هسته‌های مخفی دارد",
+      "channelName": "TechLinked",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6kRqlStNnzg/hqdefault.jpg",
+      "publishedAt": "2026-12-31T02:29:02.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6kRqlStNnzg",
+      "captionFa": "در این ویدیو به بررسی اخبار مختلف فناوری از جمله باز کردن هسته‌های غیرفعال کارت گرافیک RTX 4080 توسط ماددکرها، تغییرات جدید در اسکنر دستگاه Claude شرکت Anthropic و عذرخواهی مدیر هوش مصنوعی Meta پرداخته می‌شود. این اخبار آخرین تحولات دنیای سخت‌افزار و هوش مصنوعی را پوشش می‌دهند.",
+      "captionEn": "This video covers various tech news including modders unlocking disabled cores on an RTX 4080 GPU, updates to Anthropic's Claude device scanner, and an apology from Meta's AI chief. These stories highlight the latest developments in hardware and artificial intelligence.",
+      "category": "hardware",
+      "processedAt": "2026-12-31T09:03:56.579Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "_lvztttSpS8",
+      "title": "The Deadliest Radiation Problem No One Knows About",
+      "titleFa": "مرگبارترین مشکل تشعشعی که هیچ‌کس درباره‌اش نمی‌داند",
+      "channelName": "Veritasium",
+      "thumbnailUrl": "https://i.ytimg.com/vi/_lvztttSpS8/hqdefault.jpg",
+      "publishedAt": "2026-12-31T02:23:14.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=_lvztttSpS8",
+      "captionFa": "گاز Radon منبع مرگباری از تشعشع است که در خانه‌ها جمع می‌شود. در این ویدیو بررسی می‌شود که چرا افراد بسیار کمی از خطرات آن آگاهی دارند. این بررسی علمی به خطرات این گاز پنهان و تاثیر آن روی سلامتی می‌پردازد.",
+      "captionEn": "Radon gas is a deadly source of radiation that builds up in homes, yet very few people know about the risks. This video explores the science behind this hidden hazard and why awareness remains so low.",
+      "category": "science",
+      "processedAt": "2026-12-31T09:03:55.204Z",
+      "captionFromDescription": true
+    },
     {
       "id": "YYoHDQBxdXk",
       "title": "How did this AI NAS Raise $1,340,000 on Kickstarter?",
@@ -167,6 +223,20 @@
       "captionEn": "Google reports that an attacker obtained copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon, raising questions about whether model weights were compromised. This video discusses the security incident along with the latest updates in the AI world.",
       "category": "ai",
       "processedAt": "2026-12-30T19:16:39.743Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "zjON__Yeak0",
+      "title": "I Replaced a $6000 Subscription with Local AI",
+      "titleFa": "من یک اشتراک ۶۰۰۰ دلاری را با Local AI جایگزین کردم",
+      "channelName": "Linus Tech Tips",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zjON__Yeak0/hqdefault.jpg",
+      "publishedAt": "2026-12-29T17:06:33.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=zjON__Yeak0",
+      "captionFa": "در این ویدیو بررسی می‌کنیم که آیا خرید سخت‌افزار مناسب و صرف زمان برای توسعه می‌تواند جایگزین هزینه‌های سرسام‌آور اشتراک‌های ماهانه شود یا خیر. تیم LTT با استفاده از ورک‌استیشن هوش مصنوعی کامپکت EdgeMesa N AI+ ساخت MSI تلاش می‌کند تا یک سرویس گران‌قیمت را با هوش مصنوعی محلی جایگزین کند. این پروژه نشان می‌دهد که چگونه می‌توان با یک بار خرید سخت‌افزار از هزینه‌های مداوم جلوگیری کرد.",
+      "captionEn": "In this video, we explore whether a one-time hardware purchase and some development time can replace expensive monthly software subscriptions. Using MSI's compact EdgeMesa N AI+ workstation, the LTT team attempts to run a local AI setup to cut down thousands of dollars in yearly subscription costs. Watch to find out if this hardware solution successfully replaces a 6000-dollar subscription.",
+      "category": "ai",
+      "processedAt": "2026-12-31T09:03:47.226Z",
       "captionFromDescription": true
     },
     {
@@ -2984,48 +3054,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "UiZvk0CbId4",
-      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
-      "titleFa": "ریاضی‌دان Anthropic کار خود را از OpenAI پنهان می‌کند...",
-      "channelName": "Fireship",
-      "thumbnailUrl": "https://i.ytimg.com/vi/UiZvk0CbId4/hqdefault.jpg",
-      "publishedAt": "2026-12-09T22:22:11.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=UiZvk0CbId4",
-      "captionFa": "این ویدیو به بررسی این موضوع می‌پردازد که چگونه ریاضی‌دان Anthropic به نام Levent Alpoge اعلام کرده است او و Claude توانسته‌اند هشت مسئله ریاضی معروف دیگر از جمله حدس abc و مسئله Skolem را حل کنند. همچنین ابزاری برای کدنویسی و طراحی معرفی می‌شود. این خبر پیشرفت‌های جدید در حوزه هوش مصنوعی را نشان می‌دهد.",
-      "captionEn": "This video explores how Anthropic mathematician Levent Alpoge announced that he and Claude solved eight more famous math problems, including the abc conjecture and the Skolem problem. It also highlights a new design canvas tool for coding agents. This showcases recent advancements in artificial intelligence.",
-      "category": "ai",
-      "processedAt": "2026-12-11T01:28:41.377Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "HM4pCw4nrFY",
-      "title": "I can’t stand all this AI...",
-      "titleFa": "دیگه واقعاً نمی‌توانم این همه AI را تحمل کنم...",
-      "channelName": "Linus Tech Tips",
-      "thumbnailUrl": "https://i.ytimg.com/vi/HM4pCw4nrFY/hqdefault.jpg",
-      "publishedAt": "2026-12-09T17:00:04.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=HM4pCw4nrFY",
-      "captionFa": "در این ویدیو بررسی می‌شود که چگونه فشار بیش از حد برای استفاده از AI در ابزارهای مختلف از کنترل خارج شده است. میزبان یک افزونه مرورگر برای کاهش این قابلیت‌های بیش از حد AI در ابزارهای Google می‌سازد.",
-      "captionEn": "In this video, we explore how the aggressive push for AI integration is getting out of hand. Follow along as we build a custom browser extension to tone down the overzealous AI features in Google tools.",
-      "category": "ai",
-      "processedAt": "2026-12-11T01:28:36.726Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "Bf2pAcn394M",
-      "title": "Sneaky AI Breakthroughs Everybody Missed",
-      "titleFa": "پیشرفت‌های مخفیانه AI که همه از دست دادند",
-      "channelName": "Matt Wolfe",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Bf2pAcn394M/hqdefault.jpg",
-      "publishedAt": "2026-12-09T15:30:31.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=Bf2pAcn394M",
-      "captionFa": "در این ویدیو به بررسی ابزارهای شگفت‌انگیز AI، آزمایش‌ها و پیشرفت‌های آینده‌نگرانه‌ای می‌پردازیم که احتمالاً تا کنون ندیده‌اید. از هوش مصنوعی که می‌تواند بازی Grand Theft Auto را بازی کند تا ربات‌های انسانی و مدل‌های جدید تصویربرداری، این قسمت شامل جذاب‌ترین فناوری‌های پنهان است.",
-      "captionEn": "In this episode, we dive into the coolest AI tools, experiments, and futuristic tech advancements that you probably haven't seen yet. From AI playing Grand Theft Auto to humanoid robots and new image models, this video covers hidden breakthroughs in the AI world.",
-      "category": "robotics",
-      "processedAt": "2026-12-11T01:27:51.875Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "P63uTynf5kA",
       "title": "Adapting Web Applications for AI Agents",
       "titleFa": "سازگارسازی اپلیکیشن‌های وب برای AI Agents",
@@ -3191,20 +3219,6 @@
       "captionEn": "In this video, you will learn how to think like an engineer while enjoying fun scientific experiments. The video features vehicles provided by Rivian, including a demonstration involving charging a vehicle with actual lightning.",
       "category": "science",
       "processedAt": "2026-11-27T22:47:32.827Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "WbM7GP7QoEM",
-      "title": "Scientists Said This Wave Was Impossible",
-      "titleFa": "دانشمندان گفتند این موج غیرممکن است",
-      "channelName": "Veritasium",
-      "thumbnailUrl": "https://i.ytimg.com/vi/WbM7GP7QoEM/hqdefault.jpg",
-      "publishedAt": "2026-11-25T14:00:52.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=WbM7GP7QoEM",
-      "captionFa": "آیا امواج هیولا واقعاً وجود دارند؟ در این ویدیو به بررسی این پدیده شگفت‌انگیز و علمی پرداخته می‌شود. همچنین اطلاعاتی درباره محصولات و پروژه‌های کانال Veritasium ارائه شده است.",
-      "captionEn": "Do monster waves really exist? This video explores the science behind massive and unexpected waves. It also includes updates on Veritasium's projects and sponsor messages.",
-      "category": "science",
-      "processedAt": "2026-11-26T10:42:18.000Z",
       "captionFromDescription": true
     },
     {
