@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-12-31T23:16:39.322Z",
+  "generatedAt": "2027-01-01T14:29:31.272Z",
   "videos": [
+    {
+      "id": "4WIcjTNSbVw",
+      "title": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
+      "titleFa": "چرا مدل‌های بینایی و زبان به یک واقعیت واحد می‌رسند — فیلیپ ایزولا",
+      "channelName": "Machine Learning Street Talk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/4WIcjTNSbVw/hqdefault.jpg",
+      "publishedAt": "2027-01-01T13:21:24.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4WIcjTNSbVw",
+      "captionFa": "در این ویدیو، مصاحبه‌ای با پروفسور Phillip Isola از MIT در کنفرانس NeurIPS درباره فرضیه بازنمایی افلاطونی بررسی می‌شود. این بحث به این موضوع می‌پردازد که چگونه مدل‌های هوش مصنوعی آموزش‌دیده روی تصاویر یا متن، با بزرگ‌تر شدن به درک مشابهی از جهان می‌رسند. همچنین در مورد جزئیات این همگرایی و چگونگی شکل‌گیری نوآوری‌ها گفتگو شده است.",
+      "captionEn": "In this video, an interview with Prof. Phillip Isola from MIT at NeurIPS explores the Platonic Representation Hypothesis. It discusses how AI models trained solely on images or text start to measure the world in similar ways as they grow larger. The conversation also touches on the nuances of this convergence and where new innovations come from.",
+      "category": "ai",
+      "processedAt": "2027-01-01T14:29:31.270Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "6M6NGnJP1WA",
+      "title": "Inside AI's black box: The year in interpretability",
+      "titleFa": "در درون جعبه سیاه AI: مروری بر دستاوردهای سال در زمینه قابلیت تفسیر",
+      "channelName": "IBM Technology",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6M6NGnJP1WA/hqdefault.jpg",
+      "publishedAt": "2027-01-01T09:30:02.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=6M6NGnJP1WA",
+      "captionFa": "در این قسمت از پادکست Mixture of Experts، دیوید زاک و مارتین کین به بررسی پیشرفت‌های سال گذشته در زمینه تفسیرپذیری مکانیسمی و علم درون‌کاوی مدل‌های هوش مصنوعی می‌پردازند. آن‌ها مبانی ساختار مدل‌ها، اهمیت درک نحوه کارکرد آن‌ها برای ایمنی AI و تحقیقات جدید شرکت‌هایی مانند Anthropic و Goodfire را مورد بحث قرار می‌دهند. این گفتگو به بررسی نحوه ذخیره‌سازی اطلاعات در مدل‌ها و کشف ابزارهای جدید برای برنامه‌ریزی آن‌ها اختصاص دارد.",
+      "captionEn": "This week on Mixture of Experts, host David Zax is joined by Martin Keen for a special episode on the year in mechanistic interpretability, the science of looking inside AI models. They cover the basics of model structures, why understanding them matters for AI safety, and review the year's research from Anthropic and Goodfire. The discussion highlights how models store information and new discoveries that help AI plan ahead.",
+      "category": "ai",
+      "processedAt": "2027-01-01T14:29:23.570Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "NljjYWP_4g0",
+      "title": "AI Breaking Encryption, Security, Zero-Days, Backdoors & Cryptography | Lex Fridman Podcast #508",
+      "titleFa": "هوش مصنوعی و شکستن رمزنگاری، امنیت، آسیب‌پذیری‌های روز صفر، درهای پشتی و رمزنگاری | پادکست Lex Fridman شماره ۵۰۸",
+      "channelName": "Lex Fridman",
+      "thumbnailUrl": "https://i.ytimg.com/vi/NljjYWP_4g0/hqdefault.jpg",
+      "publishedAt": "2026-12-31T23:18:28.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+      "captionFa": "در این قسمت از پادکست، Bruce Schneier، رمزنگار و متخصص برجسته امنیت، درباره نحوه نفوذ به سیستم‌ها و ایمن‌سازی آن‌ها صحبت می‌کند. او مباحثی مانند تاثیر هوش مصنوعی بر رمزنگاری، آسیب‌پذیری‌های روز صفر و درهای پشتی را بررسی می‌کند. این گفتگو به مدت بیش از ۳۰ سال تجربه او در زمینه امنیت سایبری می‌پردازد.",
+      "captionEn": "In this podcast episode, legendary cryptographer and security expert Bruce Schneier discusses how systems are breached and how to secure them. He explores topics such as the impact of artificial intelligence on encryption, zero-day vulnerabilities, and backdoors. The conversation draws on his over 30 years of experience in cybersecurity.",
+      "category": "ai",
+      "processedAt": "2027-01-01T14:29:19.032Z",
+      "captionFromDescription": true
+    },
     {
       "id": "bteiK3LXd5g",
       "title": "Everything AssemblyAI launched in 2026",
@@ -3040,20 +3082,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "71aY1hryi8w",
-      "title": "What Invisible Light Reveals on the Gettysburg Address",
-      "titleFa": "نور نامرئی چه چیزی را درباره سخنرانی گتیسبرگ آشکار می‌کند",
-      "channelName": "Adam Savage’s Tested",
-      "thumbnailUrl": "https://i.ytimg.com/vi/71aY1hryi8w/hqdefault.jpg",
-      "publishedAt": "2026-12-10T15:00:19.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=71aY1hryi8w",
-      "captionFa": "آدام ساویج از آزمایشگاه تصویربرداری نوری در Library of Congress بازدید می‌کند تا ببیند دانشمندان چگونه از تصویربرداری چندطیفی غیرتهاجمی برای کشف جزئیات پنهان در اسناد تاریخی استفاده می‌کنند. او با کمک متخصصان مشاهده می‌کند که چگونه نورهای ماوراء بنفش، مرئی و مادون قرمز کلمات پاک‌شده در پیش‌نویس اعلامیه استقلال Thomas Jefferson و آثار روی سند Abraham Lincoln را نمایان می‌کنند.",
-      "captionEn": "Adam Savage visits the optical imaging lab at the Library of Congress to see how scientists use non-invasive multispectral imaging to uncover hidden details in historic documents. Guided by preservation experts, he witnesses how ultraviolet, visible, and infrared light reveal erased words, damage, and hidden markings on historic artifacts like Abraham Lincoln's Gettysburg Address.",
-      "category": "science",
-      "processedAt": "2026-12-11T01:28:26.304Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "P63uTynf5kA",
       "title": "Adapting Web Applications for AI Agents",
       "titleFa": "سازگارسازی اپلیکیشن‌های وب برای AI Agents",
@@ -3110,20 +3138,6 @@
       "captionFromDescription": true
     },
     {
-      "id": "phJuX__-a5Q",
-      "title": "If No Mathematician Reads the AI's Proof, Does It Still Count? (Jeremy Avigad)",
-      "titleFa": "اگر هیچ ریاضیدانی اثبات هوش مصنوعی را نخواند، آیا باز هم معتبر است؟ (Jeremy Avigad)",
-      "channelName": "Machine Learning Street Talk",
-      "thumbnailUrl": "https://i.ytimg.com/vi/phJuX__-a5Q/hqdefault.jpg",
-      "publishedAt": "2026-12-07T21:14:08.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=phJuX__-a5Q",
-      "captionFa": "در این ویدیو با Jeremy Avigad، استاد فلسفه و علوم ریاضی در Carnegie Mellon University، درباره اعتبار سنجی رسمی برای ریاضیات گفتگو می‌کنیم. او تجربیات خود را در زمینه کار با دستیارهای اثبات مانند Lean و نحوه ورود ریاضیدانان به حوزه فرمالیزاسیون به اشتراک می‌گذارد. همچنین بررسی می‌شود که اثبات‌های بررسی شده توسط ماشین کجا از درک واقعی انسان کوتاه می‌آیند.",
-      "captionEn": "In this video, we sit down with Jeremy Avigad, a professor of philosophy and mathematical sciences at Carnegie Mellon University, to discuss formal verification in mathematics. He shares his extensive experience working with proof assistants like Lean and how working mathematicians were drawn into formalization. The conversation also explores where machine-checked proofs fall short of true human understanding.",
-      "category": "ai",
-      "processedAt": "2026-12-08T01:26:50.829Z",
-      "captionFromDescription": true
-    },
-    {
       "id": "A_5xGnBny0k",
       "title": "Stealth is so much weirder than I thought...",
       "titleFa": "فناوری Stealth بسیار عجیب‌تر از آن چیزی است که فکر می‌کردم...",
@@ -3177,20 +3191,6 @@
       "captionEn": "Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting its parameters while maintaining accuracy for text, image, and video understanding. In this livestream, you will learn how CompactifAI profiles, compresses, and heals the model for agentic, multimodal, and on-prem use cases. A live demo using Comet 60B is also showcased, which is open on Hugging Face.",
       "category": "ai",
       "processedAt": "2026-12-08T01:27:08.885Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI | Lex Fridman Podcast #506",
-      "titleFa": "تهدید Superintelligent AI | پادکست Lex Fridman شماره ۵۰۶",
-      "channelName": "Lex Fridman",
-      "thumbnailUrl": "https://i.ytimg.com/vi/69lmLakvDdE/hqdefault.jpg",
-      "publishedAt": "2026-12-01T20:53:53.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=69lmLakvDdE",
-      "captionFa": "در این قسمت از پادکست، Daniel Kokotajlo، پژوهشگر AI و مدیر اجرایی AI Futures Project، درباره تهدیدات احتمالی هوش مصنوعی فوق‌هوشمند صحبت می‌کند. او همچنین سناریوهای جزئی درباره نحوه انتقال به Superintelligent AI تا سال‌های ۲۰۲۷ و ۲۰۴۰ را بررسی می‌کند.",
-      "captionEn": "In this podcast episode, AI researcher and AI Futures Project executive director Daniel Kokotajlo discusses the threat of superintelligent AI. He details scenarios of how the transition to superintelligent AI could unfold by 2027 and 2040.",
-      "category": "ai",
-      "processedAt": "2026-12-03T10:07:36.952Z",
       "captionFromDescription": true
     },
     {
