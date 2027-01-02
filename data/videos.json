@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2027-01-01T14:29:31.272Z",
+  "generatedAt": "2027-01-02T02:30:47.095Z",
   "videos": [
+    {
+      "id": "djqWBt0TY1A",
+      "title": "AI News: Anthropic Really Messed This Up",
+      "titleFa": "اخبار هوش مصنوعی: Anthropic واقعاً این کار را خراب کرد",
+      "channelName": "Matt Wolfe",
+      "thumbnailUrl": "https://i.ytimg.com/vi/djqWBt0TY1A/hqdefault.jpg",
+      "publishedAt": "2027-01-01T16:00:25.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=djqWBt0TY1A",
+      "captionFa": "در این ویدیو به بررسی مهم‌ترین اخبار و اتفاقات اخیر در حوزه هوش مصنوعی می‌پردازیم. موضوعاتی پیرامون عملکرد شرکت Anthropic و ابزارهای جدید مورد بحث قرار می‌گیرد. این ویدیو مروری سریع بر اتفاقاتی دارد که شاید از دست داده باشید.",
+      "captionEn": "This video covers the latest AI news and updates you might have missed. It discusses recent developments regarding Anthropic and various AI tools. It provides a quick recap of important happenings in the tech space.",
+      "category": "ai",
+      "processedAt": "2027-01-02T02:30:42.812Z",
+      "captionFromDescription": true
+    },
+    {
+      "id": "KgTGbDBLz3c",
+      "title": "One Hoarder's Guide to Minimalism",
+      "titleFa": "راهنمای یک فرد انباشت‌گر به سوی مینیمالیسم",
+      "channelName": "Adam Savage’s Tested",
+      "thumbnailUrl": "https://i.ytimg.com/vi/KgTGbDBLz3c/hqdefault.jpg",
+      "publishedAt": "2027-01-01T15:00:36.000Z",
+      "youtubeUrl": "https://www.youtube.com/watch?v=KgTGbDBLz3c",
+      "captionFa": "در این ویدیوی زنده، Adam Savage به سوالاتی درباره داشتن رابطه سالم و پایدار با وسایل پاسخ می‌دهد. او درباره فلسفه هدیه دادن در تعطیلات، لذت بخشیدن وسایل ارزشمند به دیگران و خاطرات کودکی خود صحبت می‌کند. همچنین، او نکاتی را برای والدین در حفظ علاقه فرزندانشان ارائه می‌دهد.",
+      "captionEn": "In this livestream excerpt, Adam Savage answers questions about having a healthy and sustainable relationship with physical possessions. He discusses holiday gift-giving, the joy of giving away prized props, and shares childhood memories behind his love of gifting. Additionally, he offers advice for parents on keeping joy attached to their kids' interests.",
+      "category": "general",
+      "processedAt": "2027-01-02T02:30:47.094Z",
+      "captionFromDescription": true
+    },
     {
       "id": "4WIcjTNSbVw",
       "title": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
@@ -3051,34 +3079,6 @@
       "captionEn": "In this episode of the Mixture of Experts podcast, hosts and guests discuss the challenges and implications of pausing AI development and who should own AI memory. The panel explores recent advances in AI's mathematical capabilities, interoperability efforts among major tech companies, and new AI-powered game development tools from Google and Roblox.",
       "category": "ai",
       "processedAt": "2026-12-11T17:50:24.390Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "Id6T3Bv5BKc",
-      "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
-      "titleFa": "آسیب‌پذیری ASP.net مایکروسافت: NemesIIS - Computerphile",
-      "channelName": "Computerphile",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Id6T3Bv5BKc/hqdefault.jpg",
-      "publishedAt": "2026-12-10T19:59:25.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
-      "captionFa": "در این ویدیو از Computerphile، دکتر استیو بگلی به بررسی NemesIIS، یک آسیب‌پذیری بحرانی در ASP.NET می‌پردازد که امکان اجرای کد از راه دور (RCE) را فراهم می‌کند. این نقص نشان می‌دهد که چگونه مشکلات منطقی و حملات تزریق می‌توانند حتی حفاظ‌های زبان‌های امن در برابر حافظه را نیز دور بزنند. همچنین نحوه استفاده از نویسه‌های Unicode برای دور زدن محدودیت‌های نام‌گذاری فایل و خطرات زنجیره اکسپلویت بررسی می‌شود.",
-      "captionEn": "In this episode of Computerphile, Dr. Steve Bagley breaks down NemesIIS, a critical vulnerability found in ASP.NET that allows for Remote Code Execution. The discussion explores how logic flaws and injection attacks can bypass memory-safe language protections, alongside the clever use of Unicode characters and exploit chaining risks.",
-      "category": "software",
-      "processedAt": "2026-12-11T01:28:46.020Z",
-      "captionFromDescription": true
-    },
-    {
-      "id": "dDTqIbV0tX0",
-      "title": "My New TV is a SCAM",
-      "titleFa": "تلویزیون جدید من یک کلاهبرداری است",
-      "channelName": "Linus Tech Tips",
-      "thumbnailUrl": "https://i.ytimg.com/vi/dDTqIbV0tX0/hqdefault.jpg",
-      "publishedAt": "2026-12-10T17:09:11.000Z",
-      "youtubeUrl": "https://www.youtube.com/watch?v=dDTqIbV0tX0",
-      "captionFa": "پس از تجربه ناموفق خرید اسپیکر از یک ون مشکوک، ما دوباره درس عبرت نگرفتیم و یک تلویزیون نسبتاً لوکس خریدیم که ظاهراً کلاهبرداری از آب درآمده است. در این ویدیو بررسی می‌کنیم که آیا این تلویزیون واقعاً یک کلاهبرداری است یا خیر.",
-      "captionEn": "After a previous sketchy purchase experience, we failed to learn our lesson and bought what appeared to be a pretty fancy TV, only to find out it might be a scam. We take a closer look at this questionable purchase to see if it lives up to any expectations or if we got scammed again.",
-      "category": "hardware",
-      "processedAt": "2026-12-11T01:28:32.335Z",
       "captionFromDescription": true
     },
     {
